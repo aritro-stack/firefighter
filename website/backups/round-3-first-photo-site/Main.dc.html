@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Firefighter — Home</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Jost:wght@300;400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit}a:hover{color:#B00000}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes kenburns{from{transform:scale(1.14)}to{transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(32px)}}
+@keyframes reveal{from{clip-path:inset(22% 0 0 0)}}
+@keyframes drift{from{transform:translateY(-7%) scale(1.16)}to{transform:translateY(7%) scale(1.16)}}
+.track{animation:marquee 52s linear infinite}
+.kb{animation:kenburns 16s cubic-bezier(.2,.6,.2,1) both}
+.in{animation:rise 1.2s cubic-bezier(.2,.7,.2,1) both}.d1{animation-delay:.3s}.d2{animation-delay:.6s}.d3{animation-delay:.9s}
+@supports (animation-timeline: view()){.sr{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 80%}.ir{animation:reveal linear both;animation-timeline:view();animation-range:entry 0% cover 40%}.px{animation:drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%}}
+.row{transition:padding .45s cubic-bezier(.2,.7,.2,1),color .3s}.row:hover{padding-left:16px;color:#B00000}
+.zoom img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.zoom:hover img{transform:scale(1.05)}
+.ul{text-decoration:none;background:linear-gradient(#B00000,#B00000) 0 100%/0 1px no-repeat;padding-bottom:4px;transition:background-size .45s}.ul:hover{background-size:100% 1px}
+.btn{transition:background-color .3s,color .3s}.btn:hover{background-color:#8C0000;color:#FFFFFF}
+.ghost{transition:background-color .3s,color .3s}.ghost:hover{background-color:#FBF8F2;color:#1B1A17}
+@media (prefers-reduced-motion: reduce){.track,.kb,.in,.sr,.ir,.px{animation:none}.row,.zoom img,.ul,.btn,.ghost{transition:none}}
+</style>
+</helmet>
+<div style="background:#F7F3EC;color:#1B1A17;font-family:Jost,system-ui,sans-serif;font-weight:400">
+<div style="background:#12351C;color:#F3E9CF;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;display:flex;justify-content:center;gap:26px;flex-wrap:wrap;padding:10px 24px;text-align:center">
+<span>Formerly Torrential Ceaseflame Pvt. Ltd.</span><span aria-hidden="true">·</span><span>Fire protection since 1998</span><span aria-hidden="true">·</span><a href="tel:+919800222888" style="text-decoration:none">+91 98002 22888</a><span aria-hidden="true">·</span><a href="mailto:info@firefighter.co.in" style="text-decoration:none;text-transform:none;letter-spacing:1px">info@firefighter.co.in</a>
+</div>
+<div style="height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></div>
+<header style="position:sticky;top:0;z-index:20;background:rgba(247,243,236,.94);backdrop-filter:blur(10px);border-bottom:1px solid #DDD5C8">
+<div style="max-width:1320px;margin:0 auto;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+<a href="Main.dc.html" aria-label="Firefighter Automation Pvt. Ltd. — home" style="display:block;line-height:0"><img src="/_blob/2dcd27cacee3c10297c7dd2479eaab58" alt="Firefighter Automation Pvt. Ltd. — The Power to Fight Fire" style="height:74px;width:auto"></a>
+<nav aria-label="Main" style="display:flex;align-items:center;gap:36px;flex-wrap:wrap;font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:12.5px">
+<a href="Services.dc.html" class="ul" style="">Services</a><a href="Projects.dc.html" class="ul" style="">Projects</a><a href="Story.dc.html" class="ul" style="">Our Story</a><a href="Contact.dc.html" class="ul" style="">Contact</a>
+<a href="Contact.dc.html" class="btn" style="text-decoration:none;background:#B00000;color:#FFFFFF;padding:13px 22px">Request a Survey</a>
+</nav>
+</div>
+</header>
+
+<section style="position:relative;height:820px;overflow:hidden;background:#2A2520">
+<img class="kb" src="/_blob/d0446882c6ee07436a4841b625051ba8" alt="Kanchenjunga at first light, seen from the Darjeeling hills" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,.12) 0%,rgba(20,16,12,.04) 35%,rgba(20,16,12,.62) 100%)"></div>
+<div style="position:absolute;left:0;right:0;bottom:110px;display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center;color:#FBF8F2;padding:0 24px">
+<p class="in" style="margin:0;font-size:12.5px;letter-spacing:5px;text-transform:uppercase">Siliguri · Darjeeling · West Bengal &#160;—&#160; Est. 1998</p>
+<h1 class="in d1" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(48px,6.4vw,92px);line-height:1.02;letter-spacing:.5px">The Power to Fight Fire</h1>
+<p class="in d2" style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:23px;max-width:680px;line-height:1.45">Fire protection, engineered and installed — from the foothills of the Himalaya to plants and hospitals across India.</p>
+<div class="in d3" style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:8px">
+<a href="Projects.dc.html" class="btn" style="text-decoration:none;color:#FFFFFF;background:#B00000;font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;padding:16px 32px">Our Work</a>
+<a href="Contact.dc.html" class="ghost" style="text-decoration:none;color:#FBF8F2;border:1px solid rgba(251,248,242,.85);font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;padding:15px 32px">Request a Site Survey</a>
+</div>
+</div>
+<div aria-hidden="true" style="position:absolute;left:50%;bottom:28px;width:1px;height:48px;background:linear-gradient(rgba(251,248,242,0),rgba(251,248,242,.9))"></div>
+</section>
+<section aria-label="Clients" style="border-bottom:1px solid #DDD5C8;display:flex;align-items:center;overflow:hidden">
+<span style="flex:0 0 auto;padding:28px 32px 28px 40px;font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11px;color:#857E72;background:#F7F3EC;position:relative;z-index:1;border-right:1px solid #DDD5C8">Trusted by</span>
+<div style="overflow:hidden;flex:1 1 auto;padding:26px 0">
+<div class="track" style="display:flex;align-items:center;width:max-content;gap:56px;font-family:'Cormorant Garamond',serif;font-size:25px;color:#8A8276;white-space:nowrap;padding-left:56px"><span>Shapoorji Pallonji</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Adani Wilmar</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Shyam Metalics</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Sun Pharma</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Cemindia</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Bisk Farm</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Larsen &amp; Toubro</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Manipal Hospitals</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Shapoorji Pallonji</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Adani Wilmar</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Shyam Metalics</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Sun Pharma</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Cemindia</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Bisk Farm</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Larsen &amp; Toubro</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span><span>Manipal Hospitals</span><span style="color:#B00000;font-size:14px" aria-hidden="true">◆</span></div>
+</div>
+</section>
+
+<section class="sr" style="max-width:900px;margin:0 auto;padding:130px 32px 120px;display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center">
+<img src="/_blob/6d3bdb1142faf49fb7e8f7bf5df1983a" alt="" aria-hidden="true" style="height:96px;width:auto">
+<p style="margin:0;font-size:12px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:#B00000">Since 1998</p>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:50px;line-height:1.18">A family firm that has spent <em>twenty-eight years</em> keeping fire where it belongs.</h2>
+<p style="margin:0;font-size:17px;font-weight:300;line-height:1.8;color:#4A463F;max-width:660px">We design, supply, install, test and maintain complete fire-protection systems for factories, warehouses, hospitals and campuses — one accountable team from the first drawing to the final handover, and long after.</p>
+<a href="Story.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase">Read our story</a>
+</section>
+
+<section style="max-width:1320px;margin:0 auto;padding:0 40px 130px;display:flex;flex-wrap:wrap;gap:72px;align-items:stretch">
+<div class="ir" style="flex:1 1 520px;min-height:700px;position:relative;overflow:hidden">
+<img class="px" src="/_blob/160ac7a7fe3ae86f0cf43566ddf8ae78" alt="Pump-room pipework with red valves" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+</div>
+<div style="flex:1 1 480px;display:flex;flex-direction:column;justify-content:center;gap:6px">
+<p style="margin:0;font-size:12px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:#B00000;margin-bottom:10px">What we do</p>
+<h2 style="margin:0 0 18px;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:44px;line-height:1.1">Everything a building needs to stand up to fire.</h2>
+<a href="Services.dc.html" class="row" style="text-decoration:none;display:flex;gap:28px;align-items:baseline;padding:19px 0;border-bottom:1px solid #DDD5C8;font-family:'Cormorant Garamond',serif;font-size:29px"><span style="font-family:Jost,sans-serif;font-size:12px;color:#B00000;letter-spacing:1px">01</span><span style="flex:1">Hydrant &amp; Sprinkler Systems</span><span aria-hidden="true" style="font-family:Jost,sans-serif;font-size:16px;color:#857E72">→</span></a><a href="Services.dc.html" class="row" style="text-decoration:none;display:flex;gap:28px;align-items:baseline;padding:19px 0;border-bottom:1px solid #DDD5C8;font-family:'Cormorant Garamond',serif;font-size:29px"><span style="font-family:Jost,sans-serif;font-size:12px;color:#B00000;letter-spacing:1px">02</span><span style="flex:1">Pump Rooms &amp; Valve Stations</span><span aria-hidden="true" style="font-family:Jost,sans-serif;font-size:16px;color:#857E72">→</span></a><a href="Services.dc.html" class="row" style="text-decoration:none;display:flex;gap:28px;align-items:baseline;padding:19px 0;border-bottom:1px solid #DDD5C8;font-family:'Cormorant Garamond',serif;font-size:29px"><span style="font-family:Jost,sans-serif;font-size:12px;color:#B00000;letter-spacing:1px">03</span><span style="flex:1">Fire Detection &amp; Alarm</span><span aria-hidden="true" style="font-family:Jost,sans-serif;font-size:16px;color:#857E72">→</span></a><a href="Services.dc.html" class="row" style="text-decoration:none;display:flex;gap:28px;align-items:baseline;padding:19px 0;border-bottom:1px solid #DDD5C8;font-family:'Cormorant Garamond',serif;font-size:29px"><span style="font-family:Jost,sans-serif;font-size:12px;color:#B00000;letter-spacing:1px">04</span><span style="flex:1">Fire Doors &amp; Panic Hardware</span><span aria-hidden="true" style="font-family:Jost,sans-serif;font-size:16px;color:#857E72">→</span></a><a href="Services.dc.html" class="row" style="text-decoration:none;display:flex;gap:28px;align-items:baseline;padding:19px 0;border-bottom:1px solid #DDD5C8;font-family:'Cormorant Garamond',serif;font-size:29px"><span style="font-family:Jost,sans-serif;font-size:12px;color:#B00000;letter-spacing:1px">05</span><span style="flex:1">Fire-Retardant Coatings</span><span aria-hidden="true" style="font-family:Jost,sans-serif;font-size:16px;color:#857E72">→</span></a><a href="Services.dc.html" class="row" style="text-decoration:none;display:flex;gap:28px;align-items:baseline;padding:19px 0;border-bottom:1px solid #DDD5C8;font-family:'Cormorant Garamond',serif;font-size:29px"><span style="font-family:Jost,sans-serif;font-size:12px;color:#B00000;letter-spacing:1px">06</span><span style="flex:1">Plumbing, Electrical &amp; HVAC</span><span aria-hidden="true" style="font-family:Jost,sans-serif;font-size:16px;color:#857E72">→</span></a><a href="Services.dc.html" class="row" style="text-decoration:none;display:flex;gap:28px;align-items:baseline;padding:19px 0;border-bottom:1px solid #DDD5C8;font-family:'Cormorant Garamond',serif;font-size:29px"><span style="font-family:Jost,sans-serif;font-size:12px;color:#B00000;letter-spacing:1px">07</span><span style="flex:1">Design, Drawings &amp; Approvals</span><span aria-hidden="true" style="font-family:Jost,sans-serif;font-size:16px;color:#857E72">→</span></a><a href="Services.dc.html" class="row" style="text-decoration:none;display:flex;gap:28px;align-items:baseline;padding:19px 0;border-bottom:1px solid #DDD5C8;font-family:'Cormorant Garamond',serif;font-size:29px"><span style="font-family:Jost,sans-serif;font-size:12px;color:#B00000;letter-spacing:1px">08</span><span style="flex:1">Maintenance &amp; AMC</span><span aria-hidden="true" style="font-family:Jost,sans-serif;font-size:16px;color:#857E72">→</span></a>
+</div>
+</section>
+
+<section style="background:#EFE8DC;padding:110px 0 120px">
+<div style="max-width:1320px;margin:0 auto;padding:0 40px;display:flex;flex-direction:column;gap:48px">
+<div class="sr" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:14px"><p style="margin:0;font-size:12px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:#B00000">How we work</p><h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:46px">From survey to handover — and after.</h2></div>
+<a href="Services.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase">All services</a>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:0"><div class="sr" style="display:flex;flex-direction:column;gap:12px;padding:28px 22px 6px;border-left:1px solid #DDD5C8"><span style="font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:#B00000;font-variant-numeric:lining-nums">01</span><span style="font-family:'Cormorant Garamond',serif;font-size:24px">Survey</span><span style="font-size:14px;font-weight:300;line-height:1.6;color:#4A463F">We walk the site and read the drawings.</span></div><div class="sr" style="display:flex;flex-direction:column;gap:12px;padding:28px 22px 6px;border-left:1px solid #DDD5C8"><span style="font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:#B00000;font-variant-numeric:lining-nums">02</span><span style="font-family:'Cormorant Garamond',serif;font-size:24px">Design</span><span style="font-size:14px;font-weight:300;line-height:1.6;color:#4A463F">Layouts and calculations to the right code.</span></div><div class="sr" style="display:flex;flex-direction:column;gap:12px;padding:28px 22px 6px;border-left:1px solid #DDD5C8"><span style="font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:#B00000;font-variant-numeric:lining-nums">03</span><span style="font-family:'Cormorant Garamond',serif;font-size:24px">Supply</span><span style="font-size:14px;font-weight:300;line-height:1.6;color:#4A463F">Approved makes, sourced and tracked.</span></div><div class="sr" style="display:flex;flex-direction:column;gap:12px;padding:28px 22px 6px;border-left:1px solid #DDD5C8"><span style="font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:#B00000;font-variant-numeric:lining-nums">04</span><span style="font-family:'Cormorant Garamond',serif;font-size:24px">Install</span><span style="font-size:14px;font-weight:300;line-height:1.6;color:#4A463F">Our own supervisors on every site.</span></div><div class="sr" style="display:flex;flex-direction:column;gap:12px;padding:28px 22px 6px;border-left:1px solid #DDD5C8"><span style="font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:#B00000;font-variant-numeric:lining-nums">05</span><span style="font-family:'Cormorant Garamond',serif;font-size:24px">Test &amp; Commission</span><span style="font-size:14px;font-weight:300;line-height:1.6;color:#4A463F">Pressure-tested, witnessed, handed over.</span></div><div class="sr" style="display:flex;flex-direction:column;gap:12px;padding:28px 22px 6px;border-left:1px solid #DDD5C8"><span style="font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:#B00000;font-variant-numeric:lining-nums">06</span><span style="font-family:'Cormorant Garamond',serif;font-size:24px">Maintain</span><span style="font-size:14px;font-weight:300;line-height:1.6;color:#4A463F">AMC visits long after the handover.</span></div></div>
+</div>
+</section>
+
+<section style="display:flex;flex-wrap:wrap">
+<a href="Services.dc.html" style="flex:1 1 560px;height:680px;position:relative;overflow:hidden;text-decoration:none;color:#FBF8F2;display:block">
+<img class="px" src="/_blob/15d44192611b3b1c2f6a675abeb658ea" alt="Engineer installing sprinkler pipework at ceiling level" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%">
+<span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,0) 38%,rgba(20,16,12,.74) 100%)"></span>
+<span class="sr" style="position:absolute;left:0;right:0;bottom:60px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:0 24px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:56px;line-height:1">Built for Industry</span>
+<span class="ghost" style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;border:1px solid rgba(251,248,242,.85);padding:11px 22px">Our services</span>
+</span>
+</a>
+<a href="Story.dc.html" style="flex:1 1 560px;height:680px;position:relative;overflow:hidden;text-decoration:none;color:#FBF8F2;display:block">
+<img class="px" src="/_blob/83f71e55fa488b33d2b903f0295213ed" alt="The Darjeeling toy train in morning mist" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%">
+<span style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,0) 38%,rgba(20,16,12,.74) 100%)"></span>
+<span class="sr" style="position:absolute;left:0;right:0;bottom:60px;display:flex;flex-direction:column;align-items:center;gap:16px;text-align:center;padding:0 24px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:56px;line-height:1">Rooted in the Hills</span>
+<span class="ghost" style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;border:1px solid rgba(251,248,242,.85);padding:11px 22px">Our story</span>
+</span>
+</a>
+</section>
+
+<section style="max-width:1320px;margin:0 auto;padding:130px 40px;display:flex;flex-direction:column;gap:52px">
+<div class="sr" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:14px"><p style="margin:0;font-size:12px;font-weight:500;letter-spacing:4px;text-transform:uppercase;color:#B00000">Selected projects</p><h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:46px">Hospitals, plants and campuses.</h2></div>
+<a href="Projects.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase">All projects</a>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px"><a href="Projects.dc.html" class="zoom sr" style="text-decoration:none;display:flex;flex-direction:column;gap:16px">
+<span style="display:block;overflow:hidden;aspect-ratio:4/5"><img src="/_blob/2388ab5d13a793859149bb2e4736572b" alt="MMCH Kalapahar Hospital Campus" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#B00000">Guwahati, Assam · Healthcare</span>
+<span style="font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.12">MMCH Kalapahar Hospital Campus</span>
+<span style="font-size:15px;font-weight:300;line-height:1.65;color:#4A463F">Sprinkler system and fire-protection pipework for Larsen &amp; Toubro, on a hospital campus under construction.</span>
+</a><a href="Projects.dc.html" class="zoom sr" style="text-decoration:none;display:flex;flex-direction:column;gap:16px">
+<span style="display:block;overflow:hidden;aspect-ratio:4/5"><img src="/_blob/b453b821a4c36c81aec8278307671a12" alt="SAJ Foods — Bisk Farm Plant" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#B00000">Butibori, Nagpur · Food processing</span>
+<span style="font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.12">SAJ Foods — Bisk Farm Plant</span>
+<span style="font-size:15px;font-weight:300;line-height:1.65;color:#4A463F">Addressable fire detection and alarm built around a Morley DXc4 panel, handed over in working order.</span>
+</a><a href="Projects.dc.html" class="zoom sr" style="text-decoration:none;display:flex;flex-direction:column;gap:16px">
+<span style="display:block;overflow:hidden;aspect-ratio:4/5"><img src="/_blob/deb4511f6a9cdd47e0f8340878200325" alt="Manipal Hospitals" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#B00000">Siliguri, West Bengal · Healthcare</span>
+<span style="font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.12">Manipal Hospitals</span>
+<span style="font-size:15px;font-weight:300;line-height:1.65;color:#4A463F">Fire-rated door and panic-bar works for the Siliguri hospital.</span>
+</a></div>
+</section>
+
+<section style="background:#12351C;color:#F3E9CF">
+<div style="max-width:1320px;margin:0 auto;padding:84px 40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:40px;text-align:center">
+<div class="sr" style="display:flex;flex-direction:column;gap:10px;align-items:center"><span style="font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;font-variant-numeric:lining-nums;color:#F3E9CF">1998</span><span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#C9C2AE">Founded</span></div><div class="sr" style="display:flex;flex-direction:column;gap:10px;align-items:center"><span style="font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;font-variant-numeric:lining-nums;color:#F3E9CF">28</span><span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#C9C2AE">Years in fire protection</span></div><div class="sr" style="display:flex;flex-direction:column;gap:10px;align-items:center"><span style="font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;font-variant-numeric:lining-nums;color:#F3E9CF">[XXX]</span><span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#C9C2AE">Projects delivered</span></div><div class="sr" style="display:flex;flex-direction:column;gap:10px;align-items:center"><span style="font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;font-variant-numeric:lining-nums;color:#F3E9CF">[XX] lakh</span><span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#C9C2AE">Sq ft protected</span></div>
+</div>
+</section>
+<section style="position:relative;height:600px;overflow:hidden;background:#24303A">
+<img class="px" src="/_blob/86cafc7ac10fe4ff7c7427ddfe4a82c6" alt="The Kanchenjunga range above layered blue hills" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%">
+<div style="position:absolute;inset:0;background:rgba(18,22,28,.32)"></div>
+<div class="sr" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;text-align:center;color:#FBF8F2;padding:0 24px">
+<p style="margin:0;font-size:12px;letter-spacing:4px;text-transform:uppercase">Siliguri · Darjeeling · West Bengal</p>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(40px,4.8vw,64px)">Plan a site survey</h2>
+<p style="margin:0;font-size:16px;font-weight:300;letter-spacing:.5px">+91 98002 22888 &#160;·&#160; +91 97339 13000 &#160;·&#160; info@firefighter.co.in</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:8px">
+<a href="Contact.dc.html" class="btn" style="text-decoration:none;color:#FFFFFF;background:#B00000;font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;padding:16px 32px">Write to us</a>
+<a href="https://wa.me/919800222888" class="ghost" style="text-decoration:none;color:#FBF8F2;border:1px solid rgba(251,248,242,.85);font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;padding:15px 32px">WhatsApp</a>
+</div>
+</div>
+</section>
+<div style="height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></div>
+<footer style="max-width:1320px;margin:0 auto;padding:72px 40px 40px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;flex-wrap:wrap;gap:48px;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:18px;flex:1 1 320px">
+<img src="/_blob/2dcd27cacee3c10297c7dd2479eaab58" alt="Firefighter Automation Pvt. Ltd." style="height:64px;width:auto;align-self:flex-start">
+<p style="margin:0;font-size:14px;font-weight:300;line-height:1.7;color:#4A463F">Firefighter Automation Pvt. Ltd.<br>(Formerly Torrential Ceaseflame Pvt. Ltd.)<br>[CIN removed]</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:14px;font-weight:300;line-height:1.7;color:#4A463F;flex:0 1 250px"><span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#1B1A17">Office</span><span>Avenue Road, Vishal Cinema Lane<br>Sevoke Road, Siliguri 734001<br>Darjeeling District, West Bengal</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:14px;font-weight:300;line-height:1.7;color:#4A463F;flex:0 1 220px"><span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#1B1A17">Reach us</span><a href="tel:+919800222888" style="text-decoration:none">+91 98002 22888</a><a href="tel:+919733913000" style="text-decoration:none">+91 97339 13000</a><a href="mailto:info@firefighter.co.in" style="text-decoration:none">info@firefighter.co.in</a></div>
+<nav aria-label="Footer" style="display:flex;flex-direction:column;gap:10px;font-size:14px;font-weight:300;line-height:1.7;color:#4A463F;flex:0 1 180px"><span style="font-size:12px;font-weight:500;letter-spacing:2.4px;text-transform:uppercase;font-size:11.5px;color:#1B1A17">Company</span><a href="Services.dc.html" style="text-decoration:none">Services</a><a href="Projects.dc.html" style="text-decoration:none">Projects</a><a href="Story.dc.html" style="text-decoration:none">Our Story</a><a href="Contact.dc.html" style="text-decoration:none">Contact</a></nav>
+</div>
+<div style="border-top:1px solid #DDD5C8;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:#857E72">
+<span>© 2026 Firefighter Automation Pvt. Ltd.</span><span style="letter-spacing:3px;text-transform:uppercase">The Power to Fight Fire</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6200}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

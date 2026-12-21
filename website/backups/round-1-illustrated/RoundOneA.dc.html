@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Round 1 — A · Himalayan Dusk</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#F4E9DA}a:hover{color:#FFB37A}
+@keyframes rise{from{transform:translateY(0);opacity:0}15%{opacity:.9}to{transform:translateY(-520px);opacity:0}}
+@keyframes drift{from{transform:translateX(-60px)}to{transform:translateX(60px)}}
+.ember{animation:rise 9s linear infinite}
+.mist{animation:drift 26s ease-in-out infinite alternate}
+@media (prefers-reduced-motion: reduce){.ember,.mist{animation:none}}
+</style>
+</helmet>
+<div style="width:1440px;height:900px;position:relative;overflow:hidden;background:#0D1120;font-family:Inter,system-ui,sans-serif;color:#F4E9DA">
+
+<svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true" style="position:absolute;inset:0;width:100%;height:100%">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1120"/><stop offset=".55" stop-color="#2B2240"/><stop offset=".8" stop-color="#7A3B3A"/><stop offset="1" stop-color="#C8643A"/></linearGradient>
+<linearGradient id="snow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD9B0"/><stop offset="1" stop-color="#E88A5A"/></linearGradient>
+<filter id="soft" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1440" height="900" fill="url(#sky)"/>
+<circle cx="1120" cy="150" r="1.4" fill="#fff" opacity=".7"/><circle cx="980" cy="90" r="1" fill="#fff" opacity=".5"/><circle cx="1290" cy="230" r="1.2" fill="#fff" opacity=".6"/><circle cx="820" cy="180" r="1" fill="#fff" opacity=".4"/><circle cx="1360" cy="70" r="1.3" fill="#fff" opacity=".6"/>
+<path d="M560 600 L760 420 L840 470 L960 300 L1010 340 L1060 270 L1120 330 L1180 290 L1290 410 L1440 380 L1440 900 L560 900Z" fill="#4A3B5E"/>
+<path d="M960 300 L1010 340 L990 360 L960 330 L935 352Z M1060 270 L1120 330 L1092 340 L1066 312 L1040 330Z M1180 290 L1230 345 L1200 350 L1176 322Z" fill="url(#snow)"/>
+<path d="M0 640 L180 560 L330 600 L470 520 L640 590 L820 530 L1000 600 L1160 540 L1320 600 L1440 570 L1440 900 L0 900Z" fill="#241C33"/>
+<g class="mist" filter="url(#soft)"><ellipse cx="700" cy="640" rx="620" ry="34" fill="#E9D7E0" opacity=".16"/><ellipse cx="300" cy="700" rx="420" ry="26" fill="#E9D7E0" opacity=".12"/></g>
+<path d="M0 730 L220 670 L420 720 L640 660 L880 720 L1100 670 L1300 720 L1440 690 L1440 900 L0 900Z" fill="#161226"/>
+<g stroke="#2A2340" stroke-width="2" fill="none" opacity=".8"><path d="M640 700 Q760 690 880 722"/><path d="M600 716 Q740 704 900 740"/><path d="M560 734 Q720 722 920 760"/></g>
+<path d="M0 810 L300 770 L620 805 L940 775 L1240 810 L1440 790 L1440 900 L0 900Z" fill="#0B0915"/>
+<g fill="#FF8A3D">
+<circle class="ember" cx="1040" cy="860" r="2.2" style="animation-delay:0s"/><circle class="ember" cx="1110" cy="880" r="1.6" style="animation-delay:2.2s"/><circle class="ember" cx="980" cy="870" r="1.8" style="animation-delay:4.1s"/><circle class="ember" cx="1180" cy="890" r="1.4" style="animation-delay:6s"/><circle class="ember" cx="1240" cy="860" r="2" style="animation-delay:1.3s"/><circle class="ember" cx="900" cy="885" r="1.4" style="animation-delay:5.2s"/>
+</g>
+</svg>
+
+<header style="position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:28px 72px">
+<a href="#" style="display:flex;align-items:center;gap:14px;text-decoration:none">
+<img src="/_blob/6d3bdb1142faf49fb7e8f7bf5df1983a" alt="Firefighter emblem" style="height:52px;width:auto">
+<span style="display:flex;flex-direction:column"><span style="font-family:Fraunces,serif;font-size:22px;font-weight:600;letter-spacing:.2px">Firefighter</span><span style="font-size:11px;letter-spacing:2.4px;text-transform:uppercase;opacity:.7">Automation Pvt. Ltd.</span></span>
+</a>
+<nav aria-label="Main" style="display:flex;gap:36px;font-size:15px;font-weight:500">
+<a href="#" style="text-decoration:none">Services</a><a href="#" style="text-decoration:none">Projects</a><a href="#" style="text-decoration:none">Sectors</a><a href="#" style="text-decoration:none">About</a><a href="#" style="text-decoration:none">Contact</a>
+</nav>
+<a href="#" style="text-decoration:none;font-size:15px;font-weight:600;padding:12px 22px;border:1px solid rgba(244,233,218,.45);border-radius:999px">Request a site survey</a>
+</header>
+
+<main style="position:absolute;left:72px;top:210px;width:720px;display:flex;flex-direction:column;gap:28px">
+<p style="margin:0;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#FFB37A">Fire protection engineers · since 1998 · Siliguri</p>
+<h1 style="margin:0;font-family:Fraunces,serif;font-weight:400;font-size:84px;line-height:1.02;letter-spacing:-1.5px">The power<br>to fight fire.</h1>
+<p style="margin:0;font-size:19px;line-height:1.6;color:#E5D8CC;max-width:600px">We design, supply, install and maintain complete fire-safety systems — hydrants and sprinklers, detection and alarm, fire-rated doors, fire-retardant paint — for factories, hospitals, warehouses and campuses.</p>
+<div style="display:flex;gap:16px;align-items:center">
+<a href="#" style="text-decoration:none;background:#E8632B;color:#1A0E08;font-weight:600;font-size:16px;padding:16px 28px;border-radius:999px">See our work</a>
+<a href="#" style="text-decoration:none;font-weight:500;font-size:16px;padding:16px 8px">What we do →</a>
+</div>
+</main>
+
+<footer style="position:absolute;left:72px;right:72px;bottom:36px;display:flex;align-items:center;justify-content:space-between;font-size:13px;color:#C9B9AE">
+<span style="letter-spacing:2px;text-transform:uppercase">Trusted on sites for</span>
+<div style="display:flex;gap:44px;font-family:Fraunces,serif;font-size:19px;color:#F4E9DA;opacity:.85">
+<span>Shapoorji Pallonji</span><span>Adani Wilmar</span><span>Shyam Metalics</span><span>Sun Pharma</span><span>Bisk Farm</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

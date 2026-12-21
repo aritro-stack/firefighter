@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Firefighter — Projects</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Jost:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}a{color:inherit}a:hover{color:#B00000}
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+@keyframes marquee{to{transform:translateX(-50%)}}@keyframes kenburns{from{transform:scale(1.14)}}@keyframes rise{from{opacity:0;transform:translateY(46px)}}@keyframes dim{from{opacity:.1;filter:blur(3px)}}@keyframes reveal{from{clip-path:inset(18% 0 0 0 round 28px);transform:scale(1.06)}}@keyframes count{from{--n:0}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes sheen{from{transform:translateX(-60%)}to{transform:translateX(160%)}}
+.cnt{counter-reset:n var(--n)}.cnt::after{content:counter(n)}
+.track{animation:marquee 64s linear infinite}.kb{animation:kenburns 18s cubic-bezier(.2,.6,.2,1) both}.in{animation:rise 1.4s cubic-bezier(.16,.8,.2,1) both}.d1{animation-delay:.2s}.d2{animation-delay:.45s}.d3{animation-delay:.7s}.ring{animation:spin 70s linear infinite}
+.go[data-rv="up"]{animation:rise 1.15s cubic-bezier(.16,.8,.2,1) both}.go[data-rv="img"]{animation:reveal 1.5s cubic-bezier(.16,.8,.2,1) both}.go .wd{animation:dim 1.1s ease both}.go .cnt{animation:count 2.2s cubic-bezier(.2,.7,.2,1) both}
+.simg{opacity:0;transition:opacity .9s ease,transform 1.6s ease;transform:scale(1.04)}.simg.show{opacity:1;transform:scale(1)}
+.tx-forest{background:url(/_blob/145b9a0050ed3141db19d56a2b632c8b) center/cover,radial-gradient(1100px 600px at 85% 0%,rgba(224,64,0,.16),transparent 62%),radial-gradient(900px 600px at 0% 100%,rgba(243,233,207,.07),transparent 60%),#0F2A19}
+.tx-char{background:url(/_blob/145b9a0050ed3141db19d56a2b632c8b) center/cover,radial-gradient(900px 520px at 50% 110%,rgba(224,64,0,.28),transparent 65%),radial-gradient(700px 400px at 10% 0%,rgba(176,0,0,.14),transparent 60%),#14110F}
+.tx-paper{background:url(/_blob/053f108d2bc632f8e9d7c1fffeb3326a) center/cover,radial-gradient(1000px 520px at 100% 0%,rgba(224,64,0,.06),transparent 60%),#FAF9F6}
+.tx-paper2{background:url(/_blob/053f108d2bc632f8e9d7c1fffeb3326a) center/cover,radial-gradient(900px 520px at 0% 0%,rgba(15,42,25,.06),transparent 60%),#F1EEE8}
+.grain{position:relative;isolation:isolate}.grain::after{content:"";position:absolute;inset:0;background:url(/_blob/b4c7b63f891155a12714bc6a5b4ef02a);opacity:.55;mix-blend-mode:overlay;pointer-events:none;z-index:-1}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1px solid rgba(243,233,207,.16);backdrop-filter:blur(8px)}
+.lift{transition:transform .6s cubic-bezier(.2,.7,.2,1)}.lift:hover{transform:translateY(-6px)}.lift img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.lift:hover img{transform:scale(1.05)}
+.ul{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding-bottom:5px;transition:background-size .5s}.ul:hover{background-size:100% 1px}
+.btn{transition:background-color .3s,transform .3s}.btn:hover{background-color:#8A0000;color:#FFFFFF;transform:translateY(-2px)}.ghost{transition:background-color .3s,color .3s}.ghost:hover{background-color:#FBF8F2;color:#121212}.srow:hover{color:#B00000}
+.ptrack{scroll-snap-type:x mandatory;scrollbar-width:none}.ptrack::-webkit-scrollbar{display:none}.ptrack>*{scroll-snap-align:start}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}@media (max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{transition:background-color .4s,color .4s}.tile:hover{background-color:#0F2A19;color:#F3E9CF}
+@media (prefers-reduced-motion: reduce){.track,.kb,.in,.ring,.go[data-rv],.go .wd,.go .cnt{animation:none}.simg,.lift,.lift img,.ul,.btn,.ghost,.tile{transition:none}}
+</style>
+</helmet>
+<div style="background:#FAF9F6;color:#121212;font-family:Jost,system-ui,sans-serif;font-weight:400">
+<div style="background:#0F2A19;color:#F3E9CF;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;padding:10px 24px;text-align:center">
+<span>Formerly Torrential Ceaseflame Pvt. Ltd.</span><span aria-hidden="true" style="opacity:.5">|</span><span>Fire protection since 1998</span><span aria-hidden="true" style="opacity:.5">|</span><a href="tel:+919800222888" style="text-decoration:none">+91 98002 22888</a><span aria-hidden="true" style="opacity:.5">|</span><a href="mailto:info@firefighter.co.in" style="text-decoration:none;text-transform:none;letter-spacing:1px">info@firefighter.co.in</a>
+</div>
+<div style="height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></div>
+<header style="position:sticky;top:0;z-index:30;background:rgba(250,249,246,.86);backdrop-filter:saturate(1.4) blur(18px);box-shadow:0 1px 0 rgba(18,18,18,.06)">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:12px;padding-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+<a href="Main.dc.html" aria-label="Firefighter Automation Pvt. Ltd. — home" style="display:block;line-height:0"><img src="/_blob/2dcd27cacee3c10297c7dd2479eaab58" alt="Firefighter Automation Pvt. Ltd. — The Power to Fight Fire" style="height:72px;width:auto"></a>
+<nav aria-label="Main" style="display:flex;align-items:center;gap:34px;flex-wrap:wrap;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:12.5px">
+<a href="Services.dc.html" class="ul" style="">Services</a><a href="Sectors.dc.html" class="ul" style="">Sectors</a><a href="Projects.dc.html" class="ul" style="color:#B00000;background-size:100% 1px;">Projects</a><a href="Story.dc.html" class="ul" style="">Our Story</a><a href="Contact.dc.html" class="ul" style="">Contact</a>
+<a href="Contact.dc.html" class="btn" style="text-decoration:none;background:#B00000;color:#FFFFFF;padding:14px 24px;border-radius:999px">Request a Survey</a>
+</nav>
+</div>
+</header>
+<section style="position:relative;height:600px;overflow:hidden;background:#1A1714">
+<img class="kb" src="/_blob/aa05b3d00252a68a87ec7617b1654779" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,12,10,.3) 0%,rgba(14,12,10,.28) 40%,rgba(14,12,10,.74) 100%)"></div>
+<div style="position:absolute;left:0;right:0;bottom:84px;display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center;color:#FBF8F2;padding:0 24px;text-shadow:0 2px 24px rgba(0,0,0,.35)">
+<p class="in" style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:5px">Projects</p>
+<h1 class="in d1" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(48px,6vw,88px);line-height:1;letter-spacing:-.5px">Work that stands up to fire.</h1>
+<p class="in d2" style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;max-width:720px;line-height:1.4">150+ projects since 1998, across nine states — a selection.</p>
+</div>
+</section>
+
+<section class="tx-paper" style="padding:100px 0 140px">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;display:flex;flex-direction:column;gap:48px">
+<div role="group" aria-label="Filter projects" style="display:flex;flex-wrap:wrap;gap:10px"><button type="button" style="font-family:Jost,sans-serif;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;padding:12px 22px;border:0;border-radius:999px;background:#121212;color:#FAF9F6;cursor:pointer">All</button><button type="button" style="font-family:Jost,sans-serif;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;padding:12px 22px;border:0;border-radius:999px;background:rgba(255,255,255,.8);color:#121212;cursor:pointer">Government</button><button type="button" style="font-family:Jost,sans-serif;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;padding:12px 22px;border:0;border-radius:999px;background:rgba(255,255,255,.8);color:#121212;cursor:pointer">Healthcare</button><button type="button" style="font-family:Jost,sans-serif;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;padding:12px 22px;border:0;border-radius:999px;background:rgba(255,255,255,.8);color:#121212;cursor:pointer">Industrial</button><button type="button" style="font-family:Jost,sans-serif;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;padding:12px 22px;border:0;border-radius:999px;background:rgba(255,255,255,.8);color:#121212;cursor:pointer">Education</button><button type="button" style="font-family:Jost,sans-serif;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;padding:12px 22px;border:0;border-radius:999px;background:rgba(255,255,255,.8);color:#121212;cursor:pointer">Warehousing</button><button type="button" style="font-family:Jost,sans-serif;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;padding:12px 22px;border:0;border-radius:999px;background:rgba(255,255,255,.8);color:#121212;cursor:pointer">Food processing</button></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:64px 40px"><div data-rv="up" style="animation-delay:0.00s"><a href="Projects.dc.html" class="lift" style="text-decoration:none;display:flex;flex-direction:column;gap:16px;border-radius:22px">
+<span style="display:block;overflow:hidden;border-radius:22px;aspect-ratio:4/3"><img src="/_blob/aa05b3d00252a68a87ec7617b1654779" alt="Circuit Bench of the Calcutta High Court" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#B00000;padding:0 4px">Government · Jalpaiguri, West Bengal</span>
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;line-height:1.1;padding:0 4px">Circuit Bench of the Calcutta High Court</span>
+<span style="font-size:15.5px;line-height:1.6;color:#3A3631;padding:0 4px">Supply, installation, testing and commissioning of the fire-fighting system for the new court complex.</span>
+<span style="font-size:13px;color:#736C62;padding:0 4px">Client: Cemindia (ITD Cementation)</span>
+</a></div><div data-rv="up" style="animation-delay:0.08s"><a href="Projects.dc.html" class="lift" style="text-decoration:none;display:flex;flex-direction:column;gap:16px;border-radius:22px">
+<span style="display:block;overflow:hidden;border-radius:22px;aspect-ratio:4/3"><img src="/_blob/aca66b2df2ae73c619cb2e28979d5b98" alt="Aerospace Museum" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#B00000;padding:0 4px">Government · Palam, New Delhi</span>
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;line-height:1.1;padding:0 4px">Aerospace Museum</span>
+<span style="font-size:15.5px;line-height:1.6;color:#3A3631;padding:0 4px">Fire protection and fire detection systems for a new national museum.</span>
+<span style="font-size:13px;color:#736C62;padding:0 4px">Client: Cemindia (ITD Cementation)</span>
+</a></div><div data-rv="up" style="animation-delay:0.16s"><a href="Projects.dc.html" class="lift" style="text-decoration:none;display:flex;flex-direction:column;gap:16px;border-radius:22px">
+<span style="display:block;overflow:hidden;border-radius:22px;aspect-ratio:4/3"><img src="/_blob/2388ab5d13a793859149bb2e4736572b" alt="MMCH Kalapahar Medical College" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#B00000;padding:0 4px">Healthcare · Guwahati, Assam</span>
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;line-height:1.1;padding:0 4px">MMCH Kalapahar Medical College</span>
+<span style="font-size:15.5px;line-height:1.6;color:#3A3631;padding:0 4px">Sprinkler system and fire-protection pipework for a medical college campus under construction.</span>
+<span style="font-size:13px;color:#736C62;padding:0 4px">Client: Larsen &amp; Toubro</span>
+</a></div><div data-rv="up" style="animation-delay:0.00s"><a href="Projects.dc.html" class="lift" style="text-decoration:none;display:flex;flex-direction:column;gap:16px;border-radius:22px">
+<span style="display:block;overflow:hidden;border-radius:22px;aspect-ratio:4/3"><img src="/_blob/70c1e0120059f7ef929a42b92edf1b82" alt="Amity University" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#B00000;padding:0 4px">Education · Ranchi, Jharkhand</span>
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;line-height:1.1;padding:0 4px">Amity University</span>
+<span style="font-size:15.5px;line-height:1.6;color:#3A3631;padding:0 4px">Fire-fighting system installed and Fire NOC obtained within the stipulated timeline.</span>
+<span style="font-size:13px;color:#736C62;padding:0 4px">Client: Shapoorji Pallonji</span>
+</a></div><div data-rv="up" style="animation-delay:0.08s"><a href="Projects.dc.html" class="lift" style="text-decoration:none;display:flex;flex-direction:column;gap:16px;border-radius:22px">
+<span style="display:block;overflow:hidden;border-radius:22px;aspect-ratio:4/3"><img src="/_blob/7196865410fb8dc5657b0a37343c8eb3" alt="Adani Wilmar Refineries" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#B00000;padding:0 4px">Industrial · Paradeep, Odisha · Haldia, West Bengal</span>
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;line-height:1.1;padding:0 4px">Adani Wilmar Refineries</span>
+<span style="font-size:15.5px;line-height:1.6;color:#3A3631;padding:0 4px">Fire protection for two refineries — the Paradeep Fire NOC came 25 days ahead of schedule.</span>
+<span style="font-size:13px;color:#736C62;padding:0 4px">Client: Adani Wilmar</span>
+</a></div><div data-rv="up" style="animation-delay:0.16s"><a href="Projects.dc.html" class="lift" style="text-decoration:none;display:flex;flex-direction:column;gap:16px;border-radius:22px">
+<span style="display:block;overflow:hidden;border-radius:22px;aspect-ratio:4/3"><img src="/_blob/dbe211126556b476bc0da98358b076be" alt="Grain Silo Projects" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#B00000;padding:0 4px">Warehousing · Bihar · West Bengal · Uttar Pradesh</span>
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;line-height:1.1;padding:0 4px">Grain Silo Projects</span>
+<span style="font-size:15.5px;line-height:1.6;color:#3A3631;padding:0 4px">Fire protection for silo complexes at Kishanganj, Araria, Malda, Sultanpur and Raebareli.</span>
+<span style="font-size:13px;color:#736C62;padding:0 4px">Client: Adani Agri Logistics</span>
+</a></div><div data-rv="up" style="animation-delay:0.00s"><a href="Projects.dc.html" class="lift" style="text-decoration:none;display:flex;flex-direction:column;gap:16px;border-radius:22px">
+<span style="display:block;overflow:hidden;border-radius:22px;aspect-ratio:4/3"><img src="/_blob/3c854889e61de763c7476cd1cbe0a62e" alt="Convention Centre &amp; State Guest House" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#B00000;padding:0 4px">Government · Guwahati, Assam</span>
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;line-height:1.1;padding:0 4px">Convention Centre &amp; State Guest House</span>
+<span style="font-size:15.5px;line-height:1.6;color:#3A3631;padding:0 4px">Supply, installation, testing, commissioning and handover of the fire-fighting works.</span>
+<span style="font-size:13px;color:#736C62;padding:0 4px">Client: Shapoorji Pallonji</span>
+</a></div><div data-rv="up" style="animation-delay:0.08s"><a href="Projects.dc.html" class="lift" style="text-decoration:none;display:flex;flex-direction:column;gap:16px;border-radius:22px">
+<span style="display:block;overflow:hidden;border-radius:22px;aspect-ratio:4/3"><img src="/_blob/b453b821a4c36c81aec8278307671a12" alt="Bisk Farm Plants" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#B00000;padding:0 4px">Food processing · Fulbari, West Bengal · Nagpur, Maharashtra</span>
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;line-height:1.1;padding:0 4px">Bisk Farm Plants</span>
+<span style="font-size:15.5px;line-height:1.6;color:#3A3631;padding:0 4px">Fire protection and detection at Fulbari; addressable fire detection on a Morley DXc4 panel at Nagpur.</span>
+<span style="font-size:13px;color:#736C62;padding:0 4px">Client: SAJ Food Products</span>
+</a></div><div data-rv="up" style="animation-delay:0.16s"><a href="Projects.dc.html" class="lift" style="text-decoration:none;display:flex;flex-direction:column;gap:16px;border-radius:22px">
+<span style="display:block;overflow:hidden;border-radius:22px;aspect-ratio:4/3"><img src="/_blob/deb4511f6a9cdd47e0f8340878200325" alt="Manipal Hospitals" style="display:block;width:100%;height:100%;object-fit:cover"></span>
+<span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#B00000;padding:0 4px">Healthcare · Siliguri, West Bengal</span>
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;line-height:1.1;padding:0 4px">Manipal Hospitals</span>
+<span style="font-size:15.5px;line-height:1.6;color:#3A3631;padding:0 4px">Fire-rated door and panic-bar works.</span>
+<span style="font-size:13px;color:#736C62;padding:0 4px">Client: Manipal Hospitals</span>
+</a></div></div>
+</div>
+</section>
+<section class="tx-paper2" style="padding:120px 0 140px">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;display:flex;flex-direction:column;gap:56px">
+<div data-rv="up" style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center"><p style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:4px;color:#B00000">Letters of appreciation</p><h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,4.4vw,64px);line-height:1.05;letter-spacing:-.5px">In their words.</h2></div>
+<div style="display:flex;flex-wrap:wrap;gap:24px"><figure data-rv="up" style="margin:0;flex:1 1 360px;display:flex;flex-direction:column;gap:22px;padding:44px 40px;background:#FAF9F6;border-radius:28px">
+<span aria-hidden="true" style="font-family:'Cormorant Garamond',serif;font-size:100px;line-height:.4;color:#B00000;height:36px">“</span>
+<blockquote style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.32">Completing the project and obtaining Fire NOC from Govt. of Odisha 25 days ahead of the stipulated timeline is a clear reflection of your organization’s commitment to excellence.</blockquote>
+<figcaption style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#736C62;line-height:1.8;margin-top:auto">Sr. Manager Procurement, Adani Wilmar Ltd.<br>Paradeep refinery · 2024</figcaption>
+</figure><figure data-rv="up" style="margin:0;flex:1 1 360px;display:flex;flex-direction:column;gap:22px;padding:44px 40px;background:#FAF9F6;border-radius:28px">
+<span aria-hidden="true" style="font-family:'Cormorant Garamond',serif;font-size:100px;line-height:.4;color:#B00000;height:36px">“</span>
+<blockquote style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.32">Your contribution has played a pivotal role towards on time completion of the project and obtaining Fire NOC … within the stipulated timeline.</blockquote>
+<figcaption style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#736C62;line-height:1.8;margin-top:auto">Asst. General Manager &amp; Project Head, Shapoorji Pallonji<br>Amity University, Ranchi · 2024</figcaption>
+</figure><figure data-rv="up" style="margin:0;flex:1 1 360px;display:flex;flex-direction:column;gap:22px;padding:44px 40px;background:#FAF9F6;border-radius:28px">
+<span aria-hidden="true" style="font-family:'Cormorant Garamond',serif;font-size:100px;line-height:.4;color:#B00000;height:36px">“</span>
+<blockquote style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.32">From the project’s inception to its conclusion, your team’s professionalism, meticulous planning, and unwavering adherence to quality standards have left a lasting and positive impression on us.</blockquote>
+<figcaption style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#736C62;line-height:1.8;margin-top:auto">Sr. Manager Procurement, Adani Wilmar Ltd.<br>Haldia Unit-2 · 2024</figcaption>
+</figure><figure data-rv="up" style="margin:0;flex:1 1 360px;display:flex;flex-direction:column;gap:22px;padding:44px 40px;background:#FAF9F6;border-radius:28px">
+<span aria-hidden="true" style="font-family:'Cormorant Garamond',serif;font-size:100px;line-height:.4;color:#B00000;height:36px">“</span>
+<blockquote style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.32">Handed over the entire project within the stipulated given time frame to our satisfaction.</blockquote>
+<figcaption style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#736C62;line-height:1.8;margin-top:auto">Principal contractor<br>East Central Railway Workshop, Harnaut · 2010</figcaption>
+</figure></div>
+</div>
+</section>
+<section class="tx-char grain" style="color:#F3E9CF;padding:200px 0 200px;position:relative">
+<svg aria-hidden="true" viewBox="0 0 1440 120" preserveAspectRatio="none" style="position:absolute;left:0;top:-1px;width:100%;height:121px;z-index:1;pointer-events:none"><path d="M0,59.6 L24,59.1 L48,58.8 L72,62.4 L96,60.2 L120,59.9 L144,57.9 L168,55.3 L192,54.7 L216,51.0 L240,48.2 L264,42.9 L288,38.3 L312,30.5 L336,23.5 L360,19.1 L384,19.5 L408,16.9 L432,22.3 L456,27.3 L480,31.1 L504,41.9 L528,45.0 L552,55.1 L576,59.7 L600,60.1 L624,65.1 L648,66.8 L672,64.7 L696,67.8 L720,65.0 L744,68.5 L768,66.8 L792,54.6 L816,42.9 L840,34.7 L864,24.3 L888,21.2 L912,21.3 L936,19.7 L960,23.6 L984,30.3 L1008,43.8 L1032,54.5 L1056,51.1 L1080,49.4 L1104,45.9 L1128,43.4 L1152,40.5 L1176,41.0 L1200,43.5 L1224,46.3 L1248,46.5 L1272,49.7 L1296,49.8 L1320,52.1 L1344,51.0 L1368,49.0 L1392,47.5 L1416,46.5 L1440,46.0 L1440,95.9 L1416,95.4 L1392,92.7 L1368,95.2 L1344,94.9 L1320,95.8 L1296,97.7 L1272,96.1 L1248,93.3 L1224,97.0 L1200,96.7 L1176,96.1 L1152,92.3 L1128,90.1 L1104,86.9 L1080,79.7 L1056,71.7 L1032,54.5 L1008,43.8 L984,30.3 L960,23.6 L936,19.7 L912,21.3 L888,21.2 L864,24.3 L840,34.7 L816,42.9 L792,54.6 L768,67.5 L744,78.1 L720,88.3 L696,93.5 L672,97.3 L648,96.5 L624,100.1 L600,97.4 L576,100.1 L552,96.5 L528,97.8 L504,94.5 L480,93.6 L456,95.7 L432,91.6 L408,89.7 L384,89.2 L360,87.7 L336,84.5 L312,82.0 L288,84.6 L264,83.6 L240,81.6 L216,83.4 L192,85.5 L168,86.8 L144,89.9 L120,87.8 L96,91.9 L72,90.0 L48,93.6 L24,93.9 L0,93.0 Z" fill="#403D3A"></path><path d="M0,0 L1440,0 L1440,46.0 L1416,46.5 L1392,47.5 L1368,49.0 L1344,51.0 L1320,52.1 L1296,49.8 L1272,49.7 L1248,46.5 L1224,46.3 L1200,43.5 L1176,41.0 L1152,40.5 L1128,43.4 L1104,45.9 L1080,49.4 L1056,51.1 L1032,54.5 L1008,43.8 L984,30.3 L960,23.6 L936,19.7 L912,21.3 L888,21.2 L864,24.3 L840,34.7 L816,42.9 L792,54.6 L768,66.8 L744,68.5 L720,65.0 L696,67.8 L672,64.7 L648,66.8 L624,65.1 L600,60.1 L576,59.7 L552,55.1 L528,45.0 L504,41.9 L480,31.1 L456,27.3 L432,22.3 L408,16.9 L384,19.5 L360,19.1 L336,23.5 L312,30.5 L288,38.3 L264,42.9 L240,48.2 L216,51.0 L192,54.7 L168,55.3 L144,57.9 L120,59.9 L96,60.2 L72,62.4 L48,58.8 L24,59.1 L0,59.6 Z" fill="#F1EEE8"></path></svg>
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;display:flex;flex-direction:column;gap:64px;position:relative;z-index:2">
+<div data-rv="up" style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center"><p style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:4px;color:#B00000;color:#F0A27A">Clients</p><h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,4.4vw,64px);line-height:1.05;letter-spacing:-.5px">Trusted on site by</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:48px 40px;align-items:center"><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.00s">Larsen &amp; Toubro</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.06s">Shapoorji Pallonji</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.12s">Adani Wilmar</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.18s">Cemindia</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.00s">Sun Pharma</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.06s">Cipla</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.12s">Godrej Properties</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.18s">Amity University</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.00s">Bisk Farm</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.06s">Shyam Group</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.12s">Summit Hotels &amp; Resorts</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.18s">PRM Group</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.00s">Aparna Packaging</span><span data-rv="up" style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:30px;color:#D8D2C6;text-align:center;animation-delay:0.06s">Manipal Hospitals</span></div>
+</div>
+</section>
+<section style="position:relative;height:680px;overflow:hidden;background:#1F2A33">
+<img class="kb" src="/_blob/86cafc7ac10fe4ff7c7427ddfe4a82c6" alt="The Kanchenjunga range above layered blue hills" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,18,24,.3) 0%,rgba(14,18,24,.34) 40%,rgba(14,18,24,.55) 100%)"></div>
+<div data-rv="up" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;color:#FBF8F2;padding:0 24px">
+<p style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:5px">Siliguri · Darjeeling · West Bengal</p>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(48px,6vw,88px);line-height:1">Plan a site survey.</h2>
+<p style="margin:0;font-size:17px;letter-spacing:.4px;opacity:.92">+91 98002 22888 &#160;·&#160; +91 97339 13000 &#160;·&#160; info@firefighter.co.in</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:10px">
+<a href="Contact.dc.html" class="btn" style="text-decoration:none;color:#FFFFFF;background:#B00000;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;padding:17px 34px;border-radius:999px">Write to us</a>
+<a href="https://wa.me/919800222888" class="ghost" style="text-decoration:none;color:#FBF8F2;border:1px solid rgba(251,248,242,.85);font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;padding:16px 34px;border-radius:999px">WhatsApp</a>
+</div>
+</div>
+</section>
+<div style="height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></div>
+<footer class="tx-forest grain" style="color:#F3E9CF">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:90px;padding-bottom:40px;display:flex;flex-direction:column;gap:60px">
+<div style="display:flex;flex-wrap:wrap;gap:56px;justify-content:space-between;align-items:flex-start">
+<div style="display:flex;gap:26px;align-items:center;flex:1 1 380px">
+<img src="/_blob/6d3bdb1142faf49fb7e8f7bf5df1983a" alt="Firefighter emblem" style="height:128px;width:auto">
+<p style="margin:0;font-size:15px;line-height:1.7;color:#D8D2C6"><span style="font-family:'Cormorant Garamond',serif;font-size:28px;color:#F3E9CF">Firefighter Automation Pvt. Ltd.</span><br>Formerly Torrential Ceaseflame Pvt. Ltd.<br>Fire protection engineers since 1998</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.7;color:#D8D2C6;flex:0 1 250px"><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#F0A27A;margin-bottom:6px">Office</span><span>Avenue Road, Vishal Cinema Lane<br>Sevoke Road, Siliguri 734001<br>Darjeeling District, West Bengal</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.7;color:#D8D2C6;flex:0 1 210px"><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#F0A27A;margin-bottom:6px">Reach us</span><a href="tel:+919800222888" style="text-decoration:none">+91 98002 22888</a><a href="tel:+919733913000" style="text-decoration:none">+91 97339 13000</a><a href="mailto:info@firefighter.co.in" style="text-decoration:none">info@firefighter.co.in</a></div>
+<nav aria-label="Footer" style="display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.7;color:#D8D2C6;flex:0 1 170px"><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#F0A27A;margin-bottom:6px">Company</span><a href="Services.dc.html" style="text-decoration:none">Services</a><a href="Sectors.dc.html" style="text-decoration:none">Sectors</a><a href="Projects.dc.html" style="text-decoration:none">Projects</a><a href="Story.dc.html" style="text-decoration:none">Our Story</a><a href="Contact.dc.html" style="text-decoration:none">Contact</a></nav>
+</div>
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:#B9B2A5;border-top:1px solid rgba(243,233,207,.14);padding-top:26px">
+<span>© 2026 Firefighter Automation Pvt. Ltd. All rights reserved.</span><span style="letter-spacing:3px;text-transform:uppercase">The Power to Fight Fire</span>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6020}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    const d = document;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const els = Array.prototype.slice.call(d.querySelectorAll('[data-rv]'));
+    if (!reduce && 'IntersectionObserver' in window) {
+      this.io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('go'); this.io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px 6% 0px', threshold: 0 });
+      els.forEach((e) => this.io.observe(e));
+    }
+    const blocks = Array.prototype.slice.call(d.querySelectorAll('[data-sb]'));
+    const imgs = Array.prototype.slice.call(d.querySelectorAll('[data-si]'));
+    if (blocks.length && 'IntersectionObserver' in window) {
+      this.io2 = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) {
+            const k = en.target.getAttribute('data-sb');
+            imgs.forEach((im) => im.classList.toggle('show', im.getAttribute('data-si') === k));
+          }
+        });
+      }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+      blocks.forEach((b) => this.io2.observe(b));
+    }
+  }
+  componentWillUnmount() { if (this.io) this.io.disconnect(); if (this.io2) this.io2.disconnect(); }
+  slide(dir) {
+    const t = document.getElementById('ptrack');
+    if (!t) return;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    t.scrollBy({ left: dir * 476, behavior: reduce ? 'auto' : 'smooth' });
+  }
+  renderVals() { return { prev: () => this.slide(-1), next: () => this.slide(1) }; }
+}
+</script>
+</body>
+</html>

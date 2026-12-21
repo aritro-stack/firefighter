@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Firefighter — Our Story</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Jost:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}a{color:inherit}a:hover{color:#B00000}
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+@keyframes marquee{to{transform:translateX(-50%)}}@keyframes kenburns{from{transform:scale(1.14)}}@keyframes rise{from{opacity:0;transform:translateY(46px)}}@keyframes dim{from{opacity:.1;filter:blur(3px)}}@keyframes reveal{from{clip-path:inset(18% 0 0 0 round 28px);transform:scale(1.06)}}@keyframes count{from{--n:0}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes sheen{from{transform:translateX(-60%)}to{transform:translateX(160%)}}
+.cnt{counter-reset:n var(--n)}.cnt::after{content:counter(n)}
+.track{animation:marquee 64s linear infinite}.kb{animation:kenburns 18s cubic-bezier(.2,.6,.2,1) both}.in{animation:rise 1.4s cubic-bezier(.16,.8,.2,1) both}.d1{animation-delay:.2s}.d2{animation-delay:.45s}.d3{animation-delay:.7s}.ring{animation:spin 70s linear infinite}
+.go[data-rv="up"]{animation:rise 1.15s cubic-bezier(.16,.8,.2,1) both}.go[data-rv="img"]{animation:reveal 1.5s cubic-bezier(.16,.8,.2,1) both}.go .wd{animation:dim 1.1s ease both}.go .cnt{animation:count 2.2s cubic-bezier(.2,.7,.2,1) both}
+.simg{opacity:0;transition:opacity .9s ease,transform 1.6s ease;transform:scale(1.04)}.simg.show{opacity:1;transform:scale(1)}
+.tx-forest{background:url(/_blob/145b9a0050ed3141db19d56a2b632c8b) center/cover,radial-gradient(1100px 600px at 85% 0%,rgba(224,64,0,.16),transparent 62%),radial-gradient(900px 600px at 0% 100%,rgba(243,233,207,.07),transparent 60%),#0F2A19}
+.tx-char{background:url(/_blob/145b9a0050ed3141db19d56a2b632c8b) center/cover,radial-gradient(900px 520px at 50% 110%,rgba(224,64,0,.28),transparent 65%),radial-gradient(700px 400px at 10% 0%,rgba(176,0,0,.14),transparent 60%),#14110F}
+.tx-paper{background:url(/_blob/053f108d2bc632f8e9d7c1fffeb3326a) center/cover,radial-gradient(1000px 520px at 100% 0%,rgba(224,64,0,.06),transparent 60%),#FAF9F6}
+.tx-paper2{background:url(/_blob/053f108d2bc632f8e9d7c1fffeb3326a) center/cover,radial-gradient(900px 520px at 0% 0%,rgba(15,42,25,.06),transparent 60%),#F1EEE8}
+.grain{position:relative;isolation:isolate}.grain::after{content:"";position:absolute;inset:0;background:url(/_blob/b4c7b63f891155a12714bc6a5b4ef02a);opacity:.55;mix-blend-mode:overlay;pointer-events:none;z-index:-1}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1px solid rgba(243,233,207,.16);backdrop-filter:blur(8px)}
+.lift{transition:transform .6s cubic-bezier(.2,.7,.2,1)}.lift:hover{transform:translateY(-6px)}.lift img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.lift:hover img{transform:scale(1.05)}
+.ul{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding-bottom:5px;transition:background-size .5s}.ul:hover{background-size:100% 1px}
+.btn{transition:background-color .3s,transform .3s}.btn:hover{background-color:#8A0000;color:#FFFFFF;transform:translateY(-2px)}.ghost{transition:background-color .3s,color .3s}.ghost:hover{background-color:#FBF8F2;color:#121212}.srow:hover{color:#B00000}
+.ptrack{scroll-snap-type:x mandatory;scrollbar-width:none}.ptrack::-webkit-scrollbar{display:none}.ptrack>*{scroll-snap-align:start}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}@media (max-width:980px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{transition:background-color .4s,color .4s}.tile:hover{background-color:#0F2A19;color:#F3E9CF}
+@media (prefers-reduced-motion: reduce){.track,.kb,.in,.ring,.go[data-rv],.go .wd,.go .cnt{animation:none}.simg,.lift,.lift img,.ul,.btn,.ghost,.tile{transition:none}}
+</style>
+</helmet>
+<div style="background:#FAF9F6;color:#121212;font-family:Jost,system-ui,sans-serif;font-weight:400">
+<div style="background:#0F2A19;color:#F3E9CF;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;padding:10px 24px;text-align:center">
+<span>Formerly Torrential Ceaseflame Pvt. Ltd.</span><span aria-hidden="true" style="opacity:.5">|</span><span>Fire protection since 1998</span><span aria-hidden="true" style="opacity:.5">|</span><a href="tel:+919800222888" style="text-decoration:none">+91 98002 22888</a><span aria-hidden="true" style="opacity:.5">|</span><a href="mailto:info@firefighter.co.in" style="text-decoration:none;text-transform:none;letter-spacing:1px">info@firefighter.co.in</a>
+</div>
+<div style="height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></div>
+<header style="position:sticky;top:0;z-index:30;background:rgba(250,249,246,.86);backdrop-filter:saturate(1.4) blur(18px);box-shadow:0 1px 0 rgba(18,18,18,.06)">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:12px;padding-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+<a href="Main.dc.html" aria-label="Firefighter Automation Pvt. Ltd. — home" style="display:block;line-height:0"><img src="/_blob/2dcd27cacee3c10297c7dd2479eaab58" alt="Firefighter Automation Pvt. Ltd. — The Power to Fight Fire" style="height:72px;width:auto"></a>
+<nav aria-label="Main" style="display:flex;align-items:center;gap:34px;flex-wrap:wrap;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:12.5px">
+<a href="Services.dc.html" class="ul" style="">Services</a><a href="Sectors.dc.html" class="ul" style="">Sectors</a><a href="Projects.dc.html" class="ul" style="">Projects</a><a href="Story.dc.html" class="ul" style="color:#B00000;background-size:100% 1px;">Our Story</a><a href="Contact.dc.html" class="ul" style="">Contact</a>
+<a href="Contact.dc.html" class="btn" style="text-decoration:none;background:#B00000;color:#FFFFFF;padding:14px 24px;border-radius:999px">Request a Survey</a>
+</nav>
+</div>
+</header>
+<section style="position:relative;height:680px;overflow:hidden;background:#1A1714">
+<img class="kb" src="/_blob/b034a53e8113a8aeee5c3106b159b078" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,12,10,.3) 0%,rgba(14,12,10,.28) 40%,rgba(14,12,10,.74) 100%)"></div>
+<div style="position:absolute;left:0;right:0;bottom:84px;display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center;color:#FBF8F2;padding:0 24px;text-shadow:0 2px 24px rgba(0,0,0,.35)">
+<p class="in" style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:5px">Our Story</p>
+<h1 class="in d1" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(48px,6vw,88px);line-height:1;letter-spacing:-.5px">Rooted in the hills since 1998.</h1>
+<p class="in d2" style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;max-width:720px;line-height:1.4">A family firm from Siliguri, at the foot of the Darjeeling hills.</p>
+</div>
+</section>
+
+<div class="tx-paper">
+<section style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;max-width:1000px;padding-top:130px;padding-bottom:70px;display:flex;flex-direction:column;align-items:center;gap:30px;text-align:center">
+<img data-rv="up" src="/_blob/6d3bdb1142faf49fb7e8f7bf5df1983a" alt="The Firefighter emblem" style="height:160px;width:auto">
+<h2 data-rv="up" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(36px,4vw,56px);line-height:1.18">Some names are earned on site, one job at a time. <em>Firefighter</em> is one of them.</h2>
+<p data-rv="up" style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;max-width:760px">What began in 1998 as a small family business in Siliguri has grown into a fire and MEP engineering company trusted by some of India’s largest builders and manufacturers. The name changed along the way. The way we work did not.</p>
+</section>
+<section style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;max-width:1120px;padding-bottom:140px"><div data-rv="up" style="display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:48px;padding:44px 0;border-top:1px solid rgba(18,18,18,.07)">
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,5.6vw,84px);line-height:.9;color:#B00000;font-variant-numeric:lining-nums">1998</span>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:6px"><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;line-height:1.1">Firefighter begins</h3><p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;max-width:640px">Rajat Mukherjee founds the family business under the name Firefighter — the name behind most of its early success.</p></div>
+</div><div data-rv="up" style="display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:48px;padding:44px 0;border-top:1px solid rgba(18,18,18,.07)">
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,5.6vw,84px);line-height:.9;color:#B00000;font-variant-numeric:lining-nums">2010</span>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:6px"><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;line-height:1.1">A railway workshop in Bihar</h3><p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;max-width:640px">A turnkey fire-fighting job for the East Central Railway workshop at Harnaut, Nalanda — built under EPIL, inspected by RITES, and handed over on time.</p></div>
+</div><div data-rv="up" style="display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:48px;padding:44px 0;border-top:1px solid rgba(18,18,18,.07)">
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,5.6vw,84px);line-height:.9;color:#B00000;font-variant-numeric:lining-nums">2018</span>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:6px"><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;line-height:1.1">Torrential Ceaseflame</h3><p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;max-width:640px">The business is incorporated as Torrential Ceaseflame Private Limited and grows into hospitals, refineries and campuses.</p></div>
+</div><div data-rv="up" style="display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:48px;padding:44px 0;border-top:1px solid rgba(18,18,18,.07)">
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,5.6vw,84px);line-height:.9;color:#B00000;font-variant-numeric:lining-nums">2023</span>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:6px"><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;line-height:1.1">A High Court bench</h3><p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;max-width:640px">Fire-fighting works for the new Circuit Bench of the Calcutta High Court at Jalpaiguri — one of our largest contracts.</p></div>
+</div><div data-rv="up" style="display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:48px;padding:44px 0;border-top:1px solid rgba(18,18,18,.07)">
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,5.6vw,84px);line-height:.9;color:#B00000;font-variant-numeric:lining-nums">2024</span>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:6px"><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;line-height:1.1">Ahead of schedule</h3><p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;max-width:640px">Letters of appreciation from Adani Wilmar and Shapoorji Pallonji — the Paradeep refinery’s Fire NOC came 25 days early.</p></div>
+</div><div data-rv="up" style="display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:48px;padding:44px 0;border-top:1px solid rgba(18,18,18,.07)">
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,5.6vw,84px);line-height:.9;color:#B00000;font-variant-numeric:lining-nums">2025</span>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:6px"><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;line-height:1.1">Delhi and Guwahati</h3><p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;max-width:640px">The Aerospace Museum at Palam, New Delhi, and the MMCH medical college campus in Guwahati for Larsen &amp; Toubro.</p></div>
+</div><div data-rv="up" style="display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:48px;padding:44px 0;border-top:1px solid rgba(18,18,18,.07)">
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,5.6vw,84px);line-height:.9;color:#B00000;font-variant-numeric:lining-nums">2026</span>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:6px"><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;line-height:1.1">The name comes home</h3><p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;max-width:640px">The company returns to its original name: Firefighter Automation Pvt. Ltd. M/s The Firefighter merges into the company.</p></div>
+</div><div data-rv="up" style="display:grid;grid-template-columns:minmax(140px,240px) 1fr;gap:48px;padding:44px 0;border-top:1px solid rgba(18,18,18,.07)">
+<span style="font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(56px,5.6vw,84px);line-height:.9;color:#B00000;font-variant-numeric:lining-nums">Today</span>
+<div style="display:flex;flex-direction:column;gap:12px;padding-top:6px"><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:36px;line-height:1.1">150+ projects, nine states</h3><p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;max-width:640px">Delhi, West Bengal, Odisha, Jharkhand, Bihar, Sikkim, Assam, Uttar Pradesh and Maharashtra.</p></div>
+</div></section>
+</div>
+<section style="position:relative;min-height:780px;overflow:hidden;color:#F3E9CF">
+<img class="kb" src="/_blob/c4a3ddee69e4bf6f19cead56b38066f3" alt="Tea garden on a hill near Darjeeling" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+<div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,42,25,0) 0%,rgba(15,42,25,.35) 38%,rgba(15,42,25,.94) 62%,#0F2A19 100%)"></div>
+<div data-rv="up" style="position:relative;margin-left:auto;max-width:620px;display:flex;flex-direction:column;justify-content:center;gap:26px;padding:130px 80px;min-height:780px;box-sizing:border-box">
+<p style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:4px;color:#B00000;color:#F0A27A">Why the hills</p>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,3.8vw,54px);line-height:1.1">Siliguri is the gateway to Darjeeling, Sikkim and the North-East.</h2>
+<p style="margin:0;font-size:18px;line-height:1.75;color:#D9D2BE">Working from the foot of the hills taught us to plan for long supply lines, hard terrain and monsoon seasons — and to finish the job anyway. That same discipline now travels with us to sites across India.</p>
+</div>
+</section>
+<section class="tx-forest grain" style="padding:120px 0 200px;position:relative">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;display:flex;flex-direction:column;gap:52px;position:relative;z-index:2">
+<div data-rv="up" style="display:flex;flex-direction:column;gap:18px"><p style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:4px;color:#B00000;color:#F0A27A">How we work</p><h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,4.4vw,64px);line-height:1.05;letter-spacing:-.5px;color:#F3E9CF">What our clients can count on.</h2></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px"><div data-rv="up" class="glass" style="display:flex;flex-direction:column;gap:16px;padding:44px 38px;border-radius:28px;animation-delay:0.00s"><span aria-hidden="true" style="width:36px;height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></span><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:32px;color:#F3E9CF">One accountable team</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#D8D2C6">Design, supply, installation and testing under one contract — no gaps between trades.</p></div><div data-rv="up" class="glass" style="display:flex;flex-direction:column;gap:16px;padding:44px 38px;border-radius:28px;animation-delay:0.10s"><span aria-hidden="true" style="width:36px;height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></span><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:32px;color:#F3E9CF">Our own supervisors</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#D8D2C6">Our own supervisors run every site; the work is checked by the people who answer for it.</p></div><div data-rv="up" class="glass" style="display:flex;flex-direction:column;gap:16px;padding:44px 38px;border-radius:28px;animation-delay:0.20s"><span aria-hidden="true" style="width:36px;height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></span><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:32px;color:#F3E9CF">We stay after handover</h3><p style="margin:0;font-size:16px;line-height:1.7;color:#D8D2C6">Annual maintenance keeps systems ready on the day they are needed.</p></div></div>
+</div>
+<svg aria-hidden="true" viewBox="0 0 1440 120" preserveAspectRatio="none" style="position:absolute;left:0;bottom:-1px;width:100%;height:121px;z-index:1;pointer-events:none"><path d="M0,50.9 L24,49.0 L48,50.5 L72,47.5 L96,51.1 L120,50.5 L144,50.0 L168,54.3 L192,54.8 L216,58.5 L240,61.3 L264,64.7 L288,69.5 L312,75.7 L336,77.4 L360,84.4 L384,83.9 L408,84.7 L432,86.8 L456,81.9 L480,76.1 L504,69.6 L528,68.8 L552,63.8 L576,63.5 L600,61.2 L624,61.3 L648,63.5 L672,68.0 L696,67.0 L720,70.3 L744,69.7 L768,72.6 L792,71.1 L816,70.8 L840,76.8 L864,79.1 L888,81.4 L912,81.4 L936,80.8 L960,77.4 L984,70.1 L1008,73.4 L1032,73.1 L1056,75.6 L1080,79.3 L1104,77.9 L1128,83.9 L1152,80.7 L1176,81.9 L1200,82.1 L1224,78.6 L1248,74.9 L1272,73.1 L1296,66.5 L1320,64.0 L1344,59.6 L1368,58.0 L1392,56.1 L1416,53.1 L1440,51.7 L1440,36.3 L1416,36.2 L1392,36.6 L1368,36.7 L1344,37.3 L1320,35.9 L1296,32.1 L1272,32.6 L1248,28.8 L1224,25.6 L1200,24.6 L1176,25.2 L1152,21.3 L1128,24.5 L1104,23.5 L1080,26.5 L1056,34.7 L1032,45.8 L1008,60.4 L984,67.8 L960,77.4 L936,80.8 L912,81.4 L888,81.4 L864,79.1 L840,76.8 L816,63.2 L792,54.8 L768,45.9 L744,33.5 L720,28.7 L696,23.3 L672,23.3 L648,20.3 L624,20.7 L600,17.8 L576,20.1 L552,19.0 L528,22.5 L504,24.9 L480,27.8 L456,32.8 L432,31.7 L408,39.3 L384,41.4 L360,44.7 L336,51.0 L312,51.1 L288,55.1 L264,56.5 L240,56.9 L216,58.5 L192,54.8 L168,53.8 L144,46.1 L120,42.2 L96,37.9 L72,34.9 L48,33.3 L24,30.9 L0,28.6 Z" fill="#3E5345"></path><path d="M0,120 L1440,120 L1440,51.7 L1416,53.1 L1392,56.1 L1368,58.0 L1344,59.6 L1320,64.0 L1296,66.5 L1272,73.1 L1248,74.9 L1224,78.6 L1200,82.1 L1176,81.9 L1152,80.7 L1128,83.9 L1104,77.9 L1080,79.3 L1056,75.6 L1032,73.1 L1008,73.4 L984,70.1 L960,77.4 L936,80.8 L912,81.4 L888,81.4 L864,79.1 L840,76.8 L816,70.8 L792,71.1 L768,72.6 L744,69.7 L720,70.3 L696,67.0 L672,68.0 L648,63.5 L624,61.3 L600,61.2 L576,63.5 L552,63.8 L528,68.8 L504,69.6 L480,76.1 L456,81.9 L432,86.8 L408,84.7 L384,83.9 L360,84.4 L336,77.4 L312,75.7 L288,69.5 L264,64.7 L240,61.3 L216,58.5 L192,54.8 L168,54.3 L144,50.0 L120,50.5 L96,51.1 L72,47.5 L48,50.5 L24,49.0 L0,50.9 Z" fill="#FAF9F6"></path></svg>
+</section>
+<section class="tx-paper" style="padding:120px 0 140px">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;display:flex;flex-direction:column;gap:56px">
+<div data-rv="up" style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center"><p style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:4px;color:#B00000">Leadership</p><h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,4.4vw,64px);line-height:1.05;letter-spacing:-.5px">The family behind the name.</h2></div>
+<div style="display:flex;flex-wrap:wrap;gap:48px;justify-content:center"><div data-rv="up" style="display:flex;flex-direction:column;gap:16px;flex:1 1 320px;max-width:420px"><div data-picture-slot style="width:100%;aspect-ratio:4 / 5;border-radius:28px;background:#E7E1D6;display:flex;align-items:center;justify-content:center;color:#736C62;font-size:13px;letter-spacing:2px;text-transform:uppercase">Portrait</div><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:34px">Rajat Mukherjee</h3><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#B00000">Founder &amp; Managing Director</span><p style="margin:0;font-size:16px;line-height:1.65;color:#3A3631">Founded Firefighter in 1998 and has led its work from Siliguri ever since.</p></div><div data-rv="up" style="display:flex;flex-direction:column;gap:16px;flex:1 1 320px;max-width:420px"><div data-picture-slot style="width:100%;aspect-ratio:4 / 5;border-radius:28px;background:#E7E1D6;display:flex;align-items:center;justify-content:center;color:#736C62;font-size:13px;letter-spacing:2px;text-transform:uppercase">Portrait</div><h3 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:34px">Aritro Mukherjee</h3><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#B00000">Projects</span><p style="margin:0;font-size:16px;line-height:1.65;color:#3A3631">Runs projects, clients and documentation across the company’s sites.</p></div></div>
+</div>
+</section>
+<section class="tx-paper2" style="padding:120px 0 140px">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;display:flex;flex-direction:column;gap:52px">
+<div data-rv="up" style="display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center"><p style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:4px;color:#B00000">On the record</p><h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(40px,4.4vw,64px);line-height:1.05;letter-spacing:-.5px">Handed over on time — then and now.</h2></div>
+<div style="display:flex;flex-wrap:wrap;gap:24px"><figure data-rv="up" style="margin:0;flex:1 1 360px;display:flex;flex-direction:column;gap:22px;padding:44px 40px;background:#FAF9F6;border-radius:28px">
+<span aria-hidden="true" style="font-family:'Cormorant Garamond',serif;font-size:100px;line-height:.4;color:#B00000;height:36px">“</span>
+<blockquote style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.32">From the project’s inception to its conclusion, your team’s professionalism, meticulous planning, and unwavering adherence to quality standards have left a lasting and positive impression on us.</blockquote>
+<figcaption style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#736C62;line-height:1.8;margin-top:auto">Sr. Manager Procurement, Adani Wilmar Ltd.<br>Haldia Unit-2 · 2024</figcaption>
+</figure><figure data-rv="up" style="margin:0;flex:1 1 360px;display:flex;flex-direction:column;gap:22px;padding:44px 40px;background:#FAF9F6;border-radius:28px">
+<span aria-hidden="true" style="font-family:'Cormorant Garamond',serif;font-size:100px;line-height:.4;color:#B00000;height:36px">“</span>
+<blockquote style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.32">Handed over the entire project within the stipulated given time frame to our satisfaction.</blockquote>
+<figcaption style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11px;color:#736C62;line-height:1.8;margin-top:auto">Principal contractor<br>East Central Railway Workshop, Harnaut · 2010</figcaption>
+</figure></div>
+</div>
+</section>
+<section style="position:relative;height:680px;overflow:hidden;background:#1F2A33">
+<img class="kb" src="/_blob/86cafc7ac10fe4ff7c7427ddfe4a82c6" alt="The Kanchenjunga range above layered blue hills" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,18,24,.3) 0%,rgba(14,18,24,.34) 40%,rgba(14,18,24,.55) 100%)"></div>
+<div data-rv="up" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;color:#FBF8F2;padding:0 24px">
+<p style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:5px">Siliguri · Darjeeling · West Bengal</p>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(48px,6vw,88px);line-height:1">Plan a site survey.</h2>
+<p style="margin:0;font-size:17px;letter-spacing:.4px;opacity:.92">+91 98002 22888 &#160;·&#160; +91 97339 13000 &#160;·&#160; info@firefighter.co.in</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:10px">
+<a href="Contact.dc.html" class="btn" style="text-decoration:none;color:#FFFFFF;background:#B00000;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;padding:17px 34px;border-radius:999px">Write to us</a>
+<a href="https://wa.me/919800222888" class="ghost" style="text-decoration:none;color:#FBF8F2;border:1px solid rgba(251,248,242,.85);font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;padding:16px 34px;border-radius:999px">WhatsApp</a>
+</div>
+</div>
+</section>
+<div style="height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></div>
+<footer class="tx-forest grain" style="color:#F3E9CF">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:90px;padding-bottom:40px;display:flex;flex-direction:column;gap:60px">
+<div style="display:flex;flex-wrap:wrap;gap:56px;justify-content:space-between;align-items:flex-start">
+<div style="display:flex;gap:26px;align-items:center;flex:1 1 380px">
+<img src="/_blob/6d3bdb1142faf49fb7e8f7bf5df1983a" alt="Firefighter emblem" style="height:128px;width:auto">
+<p style="margin:0;font-size:15px;line-height:1.7;color:#D8D2C6"><span style="font-family:'Cormorant Garamond',serif;font-size:28px;color:#F3E9CF">Firefighter Automation Pvt. Ltd.</span><br>Formerly Torrential Ceaseflame Pvt. Ltd.<br>Fire protection engineers since 1998</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.7;color:#D8D2C6;flex:0 1 250px"><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#F0A27A;margin-bottom:6px">Office</span><span>Avenue Road, Vishal Cinema Lane<br>Sevoke Road, Siliguri 734001<br>Darjeeling District, West Bengal</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.7;color:#D8D2C6;flex:0 1 210px"><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#F0A27A;margin-bottom:6px">Reach us</span><a href="tel:+919800222888" style="text-decoration:none">+91 98002 22888</a><a href="tel:+919733913000" style="text-decoration:none">+91 97339 13000</a><a href="mailto:info@firefighter.co.in" style="text-decoration:none">info@firefighter.co.in</a></div>
+<nav aria-label="Footer" style="display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.7;color:#D8D2C6;flex:0 1 170px"><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#F0A27A;margin-bottom:6px">Company</span><a href="Services.dc.html" style="text-decoration:none">Services</a><a href="Sectors.dc.html" style="text-decoration:none">Sectors</a><a href="Projects.dc.html" style="text-decoration:none">Projects</a><a href="Story.dc.html" style="text-decoration:none">Our Story</a><a href="Contact.dc.html" style="text-decoration:none">Contact</a></nav>
+</div>
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:#B9B2A5;border-top:1px solid rgba(243,233,207,.14);padding-top:26px">
+<span>© 2026 Firefighter Automation Pvt. Ltd. All rights reserved.</span><span style="letter-spacing:3px;text-transform:uppercase">The Power to Fight Fire</span>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":7720}}'>
+class Component extends DCLogic {
+  componentDidMount() {
+    const d = document;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const els = Array.prototype.slice.call(d.querySelectorAll('[data-rv]'));
+    if (!reduce && 'IntersectionObserver' in window) {
+      this.io = new IntersectionObserver((entries) => {
+        entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('go'); this.io.unobserve(en.target); } });
+      }, { rootMargin: '0px 0px 6% 0px', threshold: 0 });
+      els.forEach((e) => this.io.observe(e));
+    }
+    const blocks = Array.prototype.slice.call(d.querySelectorAll('[data-sb]'));
+    const imgs = Array.prototype.slice.call(d.querySelectorAll('[data-si]'));
+    if (blocks.length && 'IntersectionObserver' in window) {
+      this.io2 = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting) {
+            const k = en.target.getAttribute('data-sb');
+            imgs.forEach((im) => im.classList.toggle('show', im.getAttribute('data-si') === k));
+          }
+        });
+      }, { rootMargin: '-45% 0px -45% 0px', threshold: 0 });
+      blocks.forEach((b) => this.io2.observe(b));
+    }
+  }
+  componentWillUnmount() { if (this.io) this.io.disconnect(); if (this.io2) this.io2.disconnect(); }
+  slide(dir) {
+    const t = document.getElementById('ptrack');
+    if (!t) return;
+    const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    t.scrollBy({ left: dir * 476, behavior: reduce ? 'auto' : 'smooth' });
+  }
+  renderVals() { return { prev: () => this.slide(-1), next: () => this.slide(1) }; }
+}
+</script>
+</body>
+</html>

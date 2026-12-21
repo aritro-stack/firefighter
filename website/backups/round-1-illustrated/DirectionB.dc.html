@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Direction B — Tea Garden Morning</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F4D2E}a:hover{color:#B3121B}
+@keyframes steam{from{transform:translate(0,0);opacity:.5}to{transform:translate(-40px,-60px);opacity:0}}
+@keyframes chug{from{transform:translateX(0)}to{transform:translateX(-26px)}}
+.puff{animation:steam 4s ease-out infinite}
+.train{animation:chug 14s ease-in-out infinite alternate}
+@media (prefers-reduced-motion: reduce){.puff,.train{animation:none}}
+</style>
+</helmet>
+<div style="width:1440px;height:900px;position:relative;overflow:hidden;background:#F5EFE3;font-family:'DM Sans',system-ui,sans-serif;color:#1C2A20">
+
+<svg viewBox="0 0 1440 900" aria-hidden="true" style="position:absolute;left:0;bottom:0;width:1440px;height:900px">
+<circle cx="1180" cy="170" r="70" fill="#F2C48D" opacity=".55"/>
+<path d="M760 480 L850 390 L890 410 L930 250 L990 300 L1050 230 L1110 290 L1170 260 L1270 360 L1440 330 L1440 900 L760 900Z" fill="#C9D3D6"/>
+<path d="M930 250 L990 300 L968 312 L940 285 L912 300Z M1050 230 L1110 290 L1082 298 L1056 270 L1030 286Z" fill="#FFFFFF"/>
+<path d="M480 560 Q760 470 1000 520 T1440 480 L1440 900 L480 900Z" fill="#9DB39A"/>
+<path d="M0 640 Q300 560 620 610 T1240 590 T1440 600 L1440 900 L0 900Z" fill="#5E8A5B"/>
+<g stroke="#4B744A" stroke-width="5" fill="none" stroke-linecap="round">
+<path d="M60 690 Q340 620 640 668"/><path d="M40 724 Q350 652 680 704"/><path d="M20 758 Q360 684 720 740"/><path d="M760 650 Q1040 610 1400 640"/><path d="M740 686 Q1060 644 1440 676"/>
+</g>
+<path d="M0 770 Q360 720 760 770 T1440 760 L1440 900 L0 900Z" fill="#2F5A34"/>
+<g class="train">
+<path d="M880 768 Q1100 744 1440 752" stroke="#7B5B3A" stroke-width="3" fill="none"/>
+<g transform="translate(1000 716)">
+<rect x="0" y="12" width="66" height="30" rx="4" fill="#1F4D2E"/><rect x="48" y="0" width="16" height="16" fill="#1F4D2E"/><rect x="6" y="2" width="10" height="12" fill="#1F4D2E"/>
+<rect x="72" y="14" width="60" height="28" rx="4" fill="#B3121B"/><rect x="138" y="14" width="60" height="28" rx="4" fill="#B3121B"/>
+<rect x="80" y="20" width="12" height="10" fill="#F5EFE3"/><rect x="100" y="20" width="12" height="10" fill="#F5EFE3"/><rect x="146" y="20" width="12" height="10" fill="#F5EFE3"/><rect x="166" y="20" width="12" height="10" fill="#F5EFE3"/>
+<circle class="puff" cx="11" cy="-6" r="9" fill="#FFFFFF"/><circle class="puff" cx="2" cy="-14" r="7" fill="#FFFFFF" style="animation-delay:1.6s"/>
+</g>
+</g>
+</svg>
+
+<header style="position:absolute;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:26px 72px">
+<a href="#" style="display:flex;align-items:center;gap:12px;text-decoration:none">
+<img src="/_blob/6d3bdb1142faf49fb7e8f7bf5df1983a" alt="Firefighter emblem" style="height:50px;width:auto">
+<span style="font-family:'Instrument Serif',serif;font-size:28px;color:#B3121B">Firefighter</span>
+</a>
+<nav aria-label="Main" style="display:flex;gap:34px;font-size:15px;font-weight:500">
+<a href="#" style="text-decoration:none">Services</a><a href="#" style="text-decoration:none">Projects</a><a href="#" style="text-decoration:none">Sectors</a><a href="#" style="text-decoration:none">Our story</a><a href="#" style="text-decoration:none">Contact</a>
+</nav>
+<a href="#" style="text-decoration:none;font-size:15px;font-weight:700;color:#F5EFE3;background:#1F4D2E;padding:13px 22px;border-radius:8px">Get a quote</a>
+</header>
+
+<main style="position:absolute;left:72px;top:150px;width:760px;display:flex;flex-direction:column;gap:24px">
+<p style="margin:0;font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#B3121B">From the hills of North Bengal · since 1998</p>
+<h1 style="margin:0;font-family:'Instrument Serif',serif;font-weight:400;font-size:92px;line-height:.98;letter-spacing:-1px">Quietly keeping<br><em style="color:#B3121B">fire</em> in its place.</h1>
+<p style="margin:0;font-size:19px;line-height:1.6;color:#3A4A3E;max-width:600px">End-to-end fire protection — design, supply, installation and upkeep — for the factories, hospitals, warehouses and campuses of East and North-East India.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;max-width:640px">
+<span style="font-size:14px;font-weight:500;padding:9px 14px;border:1px solid #1F4D2E;border-radius:999px">Hydrants &amp; sprinklers</span>
+<span style="font-size:14px;font-weight:500;padding:9px 14px;border:1px solid #1F4D2E;border-radius:999px">Detection &amp; alarm</span>
+<span style="font-size:14px;font-weight:500;padding:9px 14px;border:1px solid #1F4D2E;border-radius:999px">Fire doors &amp; panic bars</span>
+<span style="font-size:14px;font-weight:500;padding:9px 14px;border:1px solid #1F4D2E;border-radius:999px">Fire-retardant paint</span>
+<span style="font-size:14px;font-weight:500;padding:9px 14px;border:1px solid #1F4D2E;border-radius:999px">Plumbing · electrical · HVAC</span>
+</div>
+</main>
+
+<footer style="position:absolute;left:72px;bottom:40px;display:flex;gap:56px;color:#F5EFE3">
+<div><div style="font-family:'Instrument Serif',serif;font-size:44px;line-height:1">1998</div><div style="font-size:13px;opacity:.85">the family firm begins</div></div>
+<div><div style="font-family:'Instrument Serif',serif;font-size:44px;line-height:1">[XXX]+</div><div style="font-size:13px;opacity:.85">projects handed over</div></div>
+<div><div style="font-family:'Instrument Serif',serif;font-size:44px;line-height:1">[X]</div><div style="font-size:13px;opacity:.85">states served</div></div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

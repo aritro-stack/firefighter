@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Firefighter — Services</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Jost:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}a{color:inherit}a:hover{color:#B00000}
+@property --n{syntax:'<integer>';initial-value:0;inherits:false}
+@keyframes marquee{to{transform:translateX(-50%)}}@keyframes kenburns{from{transform:scale(1.14)}}@keyframes rise{from{opacity:0;transform:translateY(48px)}}@keyframes dim{from{opacity:.14}}
+@keyframes heroout{to{transform:scale(1.1);filter:brightness(.45)}}@keyframes textout{to{opacity:0;transform:translateY(-90px)}}@keyframes spin{from{transform:rotate(-60deg)}to{transform:rotate(120deg)}}
+@keyframes grow{from{transform:scale(.84);border-radius:48px}}@keyframes slide{from{transform:translateX(28%)}}@keyframes count{from{--n:0}}@keyframes zoomin{from{transform:scale(1.22)}}
+@keyframes sfirst{0%,82%{opacity:1}100%{opacity:0}}@keyframes smid{0%,100%{opacity:0}18%,82%{opacity:1}}@keyframes slast{0%{opacity:0}18%,100%{opacity:1}}
+.cnt{counter-reset:n var(--n)}.cnt::after{content:counter(n)}
+.track{animation:marquee 64s linear infinite}.kb{animation:kenburns 18s cubic-bezier(.2,.6,.2,1) both}.in{animation:rise 1.4s cubic-bezier(.16,.8,.2,1) both}.d1{animation-delay:.2s}.d2{animation-delay:.45s}.d3{animation-delay:.7s}
+@supports (animation-timeline: view()){.sr{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 90%}.wd{animation:dim linear both;animation-timeline:--st}.hx{animation:heroout linear both;animation-timeline:view();animation-range:cover 45% cover 100%}.tx{animation:textout linear both;animation-timeline:view();animation-range:cover 50% cover 85%}.rot{animation:spin linear both;animation-timeline:view()}.gr{animation:grow linear both;animation-timeline:view();animation-range:entry 0% cover 50%}.sl{animation:slide linear both;animation-timeline:view();animation-range:entry 0% cover 55%}.cn{animation:count linear both;animation-timeline:view();animation-range:entry 30% cover 50%}.zi{animation:zoomin linear both;animation-timeline:view();animation-range:entry 0% exit 0%}.si1{animation:sfirst linear both;animation-timeline:--s1;animation-range:cover 30% cover 70%}.si8{animation:slast linear both;animation-timeline:--s8;animation-range:cover 30% cover 70%}.sim{animation:smid linear both;animation-range:cover 30% cover 70%}}
+.lift{transition:transform .6s cubic-bezier(.2,.7,.2,1),box-shadow .6s}.lift:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}.lift img{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}.lift:hover img{transform:scale(1.05)}
+.ul{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;padding-bottom:5px;transition:background-size .5s}.ul:hover{background-size:100% 1px}
+.btn{transition:background-color .3s,transform .3s}.btn:hover{background-color:#8A0000;color:#FFFFFF;transform:translateY(-2px)}.ghost{transition:background-color .3s,color .3s}.ghost:hover{background-color:#FBF8F2;color:#121212}
+.srow{transition:color .3s}.srow:hover{color:#B00000}
+@media (prefers-reduced-motion: reduce){.track,.kb,.in,.sr,.wd,.hx,.tx,.rot,.gr,.sl,.cn,.zi,.si1,.si8,.sim{animation:none}.lift,.lift img,.ul,.btn,.ghost{transition:none}}
+</style>
+</helmet>
+<div style="background:#FAF9F6;color:#121212;font-family:Jost,system-ui,sans-serif;font-weight:400">
+<div style="background:#0F2A19;color:#F3E9CF;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;display:flex;justify-content:center;gap:24px;flex-wrap:wrap;padding:10px 24px;text-align:center">
+<span>Formerly Torrential Ceaseflame Pvt. Ltd.</span><span aria-hidden="true" style="opacity:.5">|</span><span>Fire protection since 1998</span><span aria-hidden="true" style="opacity:.5">|</span><a href="tel:+919800222888" style="text-decoration:none">+91 98002 22888</a><span aria-hidden="true" style="opacity:.5">|</span><a href="mailto:info@firefighter.co.in" style="text-decoration:none;text-transform:none;letter-spacing:1px">info@firefighter.co.in</a>
+</div>
+<div style="height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></div>
+<header style="position:sticky;top:0;z-index:30;background:rgba(250,249,246,.86);backdrop-filter:saturate(1.4) blur(18px);box-shadow:0 1px 0 rgba(18,18,18,.06)">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:12px;padding-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+<a href="Main.dc.html" aria-label="Firefighter Automation Pvt. Ltd. — home" style="display:block;line-height:0"><img src="/_blob/2dcd27cacee3c10297c7dd2479eaab58" alt="Firefighter Automation Pvt. Ltd. — The Power to Fight Fire" style="height:72px;width:auto"></a>
+<nav aria-label="Main" style="display:flex;align-items:center;gap:38px;flex-wrap:wrap;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:12.5px">
+<a href="Services.dc.html" class="ul" style="color:#B00000;background-size:100% 1px;">Services</a><a href="Projects.dc.html" class="ul" style="">Projects</a><a href="Story.dc.html" class="ul" style="">Our Story</a><a href="Contact.dc.html" class="ul" style="">Contact</a>
+<a href="Contact.dc.html" class="btn" style="text-decoration:none;background:#B00000;color:#FFFFFF;padding:14px 24px;border-radius:999px">Request a Survey</a>
+</nav>
+</div>
+</header>
+<section style="position:relative;height:600px;overflow:hidden;background:#1A1714">
+<div style="position:absolute;inset:0"><img class="kb" src="/_blob/6b689102749ab6a3367afc8fb27382ec" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%"></div>
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,12,10,.25) 0%,rgba(14,12,10,.1) 40%,rgba(14,12,10,.7) 100%)"></div>
+<div style="position:absolute;left:0;right:0;bottom:84px;display:flex;flex-direction:column;align-items:center;gap:20px;text-align:center;color:#FBF8F2;padding:0 24px">
+<p class="in" style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:5px">Services</p>
+<h1 class="in d1" style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(48px,6vw,88px);line-height:1;letter-spacing:-.5px">One contractor, every fire system.</h1>
+<p class="in d2" style="margin:0;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;max-width:700px;line-height:1.4">Design, supply, installation, testing and upkeep — under one roof since 1998.</p>
+</div>
+</section>
+
+<section class="sr" style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;max-width:1100px;padding-top:110px;padding-bottom:50px;display:flex;flex-direction:column;align-items:center;gap:30px;text-align:center">
+<p style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(30px,3vw,42px);line-height:1.3">Most buildings need several fire systems working together. We deliver all of them — and the MEP around them — so you deal with one accountable team from first drawing to final handover.</p>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631;color:#7C766C;font-size:16px">Every system is designed and executed to the National Building Code, BIS standards and State Fire &amp; Emergency Services rules.</p>
+<nav aria-label="Services" style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:10px"><a href="#s1" style="text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:20px;padding:11px 20px;border-radius:999px;background:#F1EEE8">Fire Protection Systems</a><a href="#s2" style="text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:20px;padding:11px 20px;border-radius:999px;background:#F1EEE8">Fire Detection &amp; Life Safety</a><a href="#s3" style="text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:20px;padding:11px 20px;border-radius:999px;background:#F1EEE8">Passive Fire Protection</a><a href="#s4" style="text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:20px;padding:11px 20px;border-radius:999px;background:#F1EEE8">Electrical &amp; ELV</a><a href="#s5" style="text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:20px;padding:11px 20px;border-radius:999px;background:#F1EEE8">Plumbing, HVAC &amp; Utility Piping</a><a href="#s6" style="text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:20px;padding:11px 20px;border-radius:999px;background:#F1EEE8">Engineering, Design &amp; Consultancy</a><a href="#s7" style="text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:20px;padding:11px 20px;border-radius:999px;background:#F1EEE8">Fire Safety Compliance &amp; NOC</a><a href="#s8" style="text-decoration:none;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:20px;padding:11px 20px;border-radius:999px;background:#F1EEE8">Maintenance &amp; AMC</a></nav>
+</section>
+<section id="s1" style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;flex-direction:row;gap:88px;align-items:center">
+<div class="gr" style="flex:1 1 560px;height:560px;position:relative;overflow:hidden;border-radius:28px"><img src="/_blob/15d44192611b3b1c2f6a675abeb658ea" alt="Fire Protection Systems" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+<div class="sr" style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#B00000;font-variant-numeric:lining-nums">01</span>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,3.6vw,54px);line-height:1.05">Fire Protection Systems</h2>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631">Hydrant, sprinkler and pump-house systems — engineered, installed, tested and commissioned.</p>
+<ul style="margin:4px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 28px;font-size:16px;color:#121212"><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Fire hydrant &amp; hose reel systems</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Automatic sprinkler systems</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Fire pump houses</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Wet riser &amp; downcomer systems</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Foam &amp; water monitor systems</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Clean agent &amp; kitchen suppression</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Portable fire extinguishers</span></li></ul>
+<a href="Contact.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:#B00000;align-self:flex-start;margin-top:12px">Enquire about this</a>
+</div>
+</section><section id="s2" style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;flex-direction:row-reverse;gap:88px;align-items:center">
+<div class="gr" style="flex:1 1 560px;height:560px;position:relative;overflow:hidden;border-radius:28px"><img src="/_blob/76b05ee62317a7c3b5278dec8cac288e" alt="Fire Detection &amp; Life Safety" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+<div class="sr" style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#B00000;font-variant-numeric:lining-nums">02</span>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,3.6vw,54px);line-height:1.05">Fire Detection &amp; Life Safety</h2>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631">Early detection, clear warning and an orderly way out.</p>
+<ul style="margin:4px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 28px;font-size:16px;color:#121212"><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Addressable &amp; conventional fire alarms</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Smoke, heat, beam &amp; flame detection</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Manual call points, hooters &amp; sounders</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Voice evacuation &amp; public address</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Fire alarm integration &amp; monitoring</span></li></ul>
+<a href="Contact.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:#B00000;align-self:flex-start;margin-top:12px">Enquire about this</a>
+</div>
+</section><section id="s3" style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;flex-direction:row;gap:88px;align-items:center">
+<div class="gr" style="flex:1 1 560px;height:560px;position:relative;overflow:hidden;border-radius:28px"><img src="/_blob/deb4511f6a9cdd47e0f8340878200325" alt="Passive Fire Protection" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+<div class="sr" style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#B00000;font-variant-numeric:lining-nums">03</span>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,3.6vw,54px);line-height:1.05">Passive Fire Protection</h2>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631">Doors, hardware and coatings that hold a fire back and keep exits open.</p>
+<ul style="margin:4px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 28px;font-size:16px;color:#121212"><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Fire-rated door sets</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Panic bars &amp; door closers</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Fire-retardant coatings for steel</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Repair &amp; refurbishment</span></li></ul>
+<a href="Contact.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:#B00000;align-self:flex-start;margin-top:12px">Enquire about this</a>
+</div>
+</section><section id="s4" style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;flex-direction:row-reverse;gap:88px;align-items:center">
+<div class="gr" style="flex:1 1 560px;height:560px;position:relative;overflow:hidden;border-radius:28px"><img src="/_blob/b863f866c907f35bfa125c047132165d" alt="Electrical &amp; ELV" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+<div class="sr" style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#B00000;font-variant-numeric:lining-nums">04</span>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,3.6vw,54px);line-height:1.05">Electrical &amp; ELV</h2>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631">Power and low-voltage systems that modern buildings depend on.</p>
+<ul style="margin:4px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 28px;font-size:16px;color:#121212"><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>HT &amp; LT power distribution &amp; panels</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>DG synchronisation &amp; integration</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Earthing &amp; lightning protection</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>CCTV &amp; access control</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Structured &amp; fibre cabling, LAN</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>BMS integration</span></li></ul>
+<a href="Contact.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:#B00000;align-self:flex-start;margin-top:12px">Enquire about this</a>
+</div>
+</section><section id="s5" style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;flex-direction:row;gap:88px;align-items:center">
+<div class="gr" style="flex:1 1 560px;height:560px;position:relative;overflow:hidden;border-radius:28px"><img src="/_blob/472c4c6a9068891045e3d89fc72f23da" alt="Plumbing, HVAC &amp; Utility Piping" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+<div class="sr" style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#B00000;font-variant-numeric:lining-nums">05</span>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,3.6vw,54px);line-height:1.05">Plumbing, HVAC &amp; Utility Piping</h2>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631">The rest of the MEP package, from the same accountable team.</p>
+<ul style="margin:4px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 28px;font-size:16px;color:#121212"><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Internal &amp; external water supply</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Drainage &amp; sewerage networks</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Utility pumping &amp; industrial piping</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Sanitary plumbing</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Ventilation &amp; air-conditioning</span></li></ul>
+<a href="Contact.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:#B00000;align-self:flex-start;margin-top:12px">Enquire about this</a>
+</div>
+</section><section id="s6" style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;flex-direction:row-reverse;gap:88px;align-items:center">
+<div class="gr" style="flex:1 1 560px;height:560px;position:relative;overflow:hidden;border-radius:28px"><img src="/_blob/ab5ef7928be1ba48714d0138349e8d4c" alt="Engineering, Design &amp; Consultancy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+<div class="sr" style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#B00000;font-variant-numeric:lining-nums">06</span>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,3.6vw,54px);line-height:1.05">Engineering, Design &amp; Consultancy</h2>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631">From concept to as-built — drawings, calculations and documents that hold up to scrutiny.</p>
+<ul style="margin:4px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 28px;font-size:16px;color:#121212"><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Fire protection design</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Hydraulic calculations</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>BOQ &amp; technical specifications</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Shop &amp; as-built drawings</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>MEP coordination &amp; value engineering</span></li></ul>
+<a href="Contact.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:#B00000;align-self:flex-start;margin-top:12px">Enquire about this</a>
+</div>
+</section><section id="s7" style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;flex-direction:row;gap:88px;align-items:center">
+<div class="gr" style="flex:1 1 560px;height:560px;position:relative;overflow:hidden;border-radius:28px"><img src="/_blob/eaf7bb7265153a1ffb4527f4925350d2" alt="Fire Safety Compliance &amp; NOC" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+<div class="sr" style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#B00000;font-variant-numeric:lining-nums">07</span>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,3.6vw,54px);line-height:1.05">Fire Safety Compliance &amp; NOC</h2>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631">We see the building through to its Fire NOC — and keep it compliant afterwards.</p>
+<ul style="margin:4px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 28px;font-size:16px;color:#121212"><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Fire safety audits &amp; risk assessments</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Fire NOC consultancy</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Liaison with fire authorities</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Third-party inspection support</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Existing system evaluation</span></li></ul>
+<a href="Contact.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:#B00000;align-self:flex-start;margin-top:12px">Enquire about this</a>
+</div>
+</section><section id="s8" style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:70px;padding-bottom:70px;display:flex;flex-wrap:wrap;flex-direction:row-reverse;gap:88px;align-items:center">
+<div class="gr" style="flex:1 1 560px;height:560px;position:relative;overflow:hidden;border-radius:28px"><img src="/_blob/94d783a2979a75d3840fee35c375bd88" alt="Maintenance &amp; AMC" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover"></div>
+<div class="sr" style="flex:1 1 420px;display:flex;flex-direction:column;gap:22px">
+<span style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#B00000;font-variant-numeric:lining-nums">08</span>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(38px,3.6vw,54px);line-height:1.05">Maintenance &amp; AMC</h2>
+<p style="margin:0;font-size:18px;line-height:1.7;color:#3A3631">Systems that work on the one day they are needed.</p>
+<ul style="margin:4px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 28px;font-size:16px;color:#121212"><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Annual maintenance contracts</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Preventive &amp; breakdown maintenance</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Testing &amp; re-commissioning</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Retrofit &amp; modernisation</span></li><li style="display:flex;gap:12px;align-items:baseline"><span aria-hidden="true" style="color:#B00000;font-size:9px">◆</span><span>Spares &amp; technical support</span></li></ul>
+<a href="Contact.dc.html" class="ul" style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;color:#B00000;align-self:flex-start;margin-top:12px">Enquire about this</a>
+</div>
+</section><div style="height:90px"></div><section style="position:relative;height:680px;overflow:hidden;background:#1F2A33">
+<img class="zi" src="/_blob/86cafc7ac10fe4ff7c7427ddfe4a82c6" alt="The Kanchenjunga range above layered blue hills" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%">
+<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,18,24,.15),rgba(14,18,24,.5))"></div>
+<div class="sr" style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;color:#FBF8F2;padding:0 24px">
+<p style="margin:0;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;letter-spacing:5px">Siliguri · Darjeeling · West Bengal</p>
+<h2 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(48px,6vw,88px);line-height:1">Plan a site survey.</h2>
+<p style="margin:0;font-size:17px;letter-spacing:.4px;opacity:.92">+91 98002 22888 &#160;·&#160; +91 97339 13000 &#160;·&#160; info@firefighter.co.in</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:10px">
+<a href="Contact.dc.html" class="btn" style="text-decoration:none;color:#FFFFFF;background:#B00000;font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;padding:17px 34px;border-radius:999px">Write to us</a>
+<a href="https://wa.me/919800222888" class="ghost" style="text-decoration:none;color:#FBF8F2;border:1px solid rgba(251,248,242,.85);font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;padding:16px 34px;border-radius:999px">WhatsApp</a>
+</div>
+</div>
+</section>
+<div style="height:3px;background:linear-gradient(90deg,#E04000,#B00000)"></div>
+<footer style="background:#F1EEE8">
+<div style="max-width:1320px;margin:0 auto;padding-left:40px;padding-right:40px;padding-top:84px;padding-bottom:40px;display:flex;flex-direction:column;gap:56px">
+<div style="display:flex;flex-wrap:wrap;gap:56px;justify-content:space-between;align-items:flex-start">
+<div style="display:flex;gap:24px;align-items:center;flex:1 1 360px">
+<img src="/_blob/6d3bdb1142faf49fb7e8f7bf5df1983a" alt="Firefighter emblem" style="height:120px;width:auto">
+<p style="margin:0;font-size:15px;line-height:1.7;color:#3A3631"><span style="font-family:'Cormorant Garamond',serif;font-size:24px;color:#121212">Firefighter Automation Pvt. Ltd.</span><br>(Formerly Torrential Ceaseflame Pvt. Ltd.)<br>[CIN removed]</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.7;color:#3A3631;flex:0 1 250px"><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#121212;margin-bottom:6px">Office</span><span>Avenue Road, Vishal Cinema Lane<br>Sevoke Road, Siliguri 734001<br>Darjeeling District, West Bengal</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.7;color:#3A3631;flex:0 1 210px"><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#121212;margin-bottom:6px">Reach us</span><a href="tel:+919800222888" style="text-decoration:none">+91 98002 22888</a><a href="tel:+919733913000" style="text-decoration:none">+91 97339 13000</a><a href="mailto:info@firefighter.co.in" style="text-decoration:none">info@firefighter.co.in</a></div>
+<nav aria-label="Footer" style="display:flex;flex-direction:column;gap:10px;font-size:15px;line-height:1.7;color:#3A3631;flex:0 1 170px"><span style="font-size:12px;font-weight:500;letter-spacing:2.6px;text-transform:uppercase;font-size:11.5px;color:#121212;margin-bottom:6px">Company</span><a href="Services.dc.html" style="text-decoration:none">Services</a><a href="Projects.dc.html" style="text-decoration:none">Projects</a><a href="Story.dc.html" style="text-decoration:none">Our Story</a><a href="Contact.dc.html" style="text-decoration:none">Contact</a></nav>
+</div>
+<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:#7C766C">
+<span>© 2026 Firefighter Automation Pvt. Ltd. All rights reserved.</span><span style="letter-spacing:3px;text-transform:uppercase">The Power to Fight Fire</span>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":8120}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
