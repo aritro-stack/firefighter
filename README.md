@@ -1,8 +1,11 @@
-# firefighter
+# Firefighter · Utkarsh v5
 
-Files for Firefighter Automation Pvt. Ltd. (Formerly Torrential Ceaseflame Pvt. Ltd.) — firefighter.co.in.
+This branch preserves the original project supplied on 21 December 2026. It is independent of the main website and the published GitHub Pages branch. Keep it as a reference and avoid merging it into either branch.
 
-| Path | What |
-|---|---|
-| `website/` | The company website project: pages, build script, photos, logo, textures, docs, backups of every design round. Start with `website/README.md`. |
-| `firefighter-emblem-email.png`, `firefighter-emblem-email-transparent.gif` | Emblem used in the email signature. Do not move or rename — mails link to them. |
+- [Original ZIP](Firefighter-Final-v5.zip)
+- [Extracted site](website/)
+- [Design and motion notes](website/study.html)
+
+To preview, extract the ZIP locally and open index.html. The site includes five visitor pages and one design study. The enquiry form prepares a draft.
+
+The original ZIP has SHA-256 checksum `df453868164f74d3b80db7e6102c5a8a0e6d2be9c548025dc5317cd60935c6c3`.
