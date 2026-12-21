@@ -29,3 +29,9 @@ Backup: `backups/round-4-apple-motion/`
 - New **Sectors** page (12 sectors). Home gains sectors grid, client quotes, why Firefighter, where we work. Services gains FAQ. Our Story gains 2025 entry, leadership (portrait slots), on-the-record quotes. Projects gains 4 letters of appreciation on a textured client wall.
 - This project folder created.
 Backup: `backups/round-5-current/`
+
+## 21 Dec 2026 — plain HTML export + live draft
+- `source/export_static.py` turns the canvas pages into a normal website (`site/`): real page names (index, services, sectors, projects, story, contact), local images, page titles and descriptions, favicon.
+- Enquiry form opens the visitor's mail app with the details filled in, addressed to info@firefighter.co.in (until a form service is wired).
+- Published to GitHub Pages as a draft: https://aritro-stack.github.io/firefighter/ (search engines blocked).
+- Not yet done: mobile layout (Tier 1 in PM-REVIEW.md).
